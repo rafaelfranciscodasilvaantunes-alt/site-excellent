@@ -1,4 +1,6 @@
-const CACHE_NAME = 'plataforma-obras-offline-v2';
+// Suba o número a cada publicação que muda um arquivo do APP_SHELL. O cache abaixo
+// responde primeiro, e o celular só baixa a versão nova quando este arquivo muda.
+const CACHE_NAME = 'plataforma-obras-offline-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -10,7 +12,9 @@ const APP_SHELL = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)));
+  // 'reload' busca na rede, sem a cópia que o navegador guarda por alguns minutos.
+  const pedidos = APP_SHELL.map((url) => new Request(url, { cache: 'reload' }));
+  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(pedidos)));
   self.skipWaiting();
 });
 

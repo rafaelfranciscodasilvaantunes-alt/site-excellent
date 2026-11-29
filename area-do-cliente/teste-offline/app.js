@@ -1,3 +1,13 @@
+// Bloqueio de moldura (EXC-150): a página só aparece, e o app só começa, quando
+// ela é a janela de cima. Na dúvida (erro ao ler), não é.
+const NO_TOPO = (() => {
+  try {
+    return window.top === window.self;
+  } catch {
+    return false;
+  }
+})();
+
 const DATABASE_NAME = 'plataforma-obras-offline';
 const DATABASE_VERSION = 1;
 const STORE_NAME = 'apontamentos';
@@ -349,21 +359,25 @@ async function registerServiceWorker() {
   }
 }
 
-form.addEventListener('submit', saveEntry);
-window.addEventListener('online', () => synchronizePending());
-window.addEventListener('offline', () => setConnectionState('offline'));
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') synchronizePending();
-});
+if (NO_TOPO) {
+  document.documentElement.classList.add('pagina-no-topo');
 
-setInterval(() => {
-  if (document.visibilityState === 'visible') synchronizePending();
-}, 5_000);
+  form.addEventListener('submit', saveEntry);
+  window.addEventListener('online', () => synchronizePending());
+  window.addEventListener('offline', () => setConnectionState('offline'));
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') synchronizePending();
+  });
 
-await openDatabase();
-await registerServiceWorker();
-await describeStorage();
-await renderEntries();
-setConnectionState(navigator.onLine ? 'online' : 'offline');
-await synchronizePending();
-document.documentElement.dataset.appReady = 'true';
+  setInterval(() => {
+    if (document.visibilityState === 'visible') synchronizePending();
+  }, 5_000);
+
+  await openDatabase();
+  await registerServiceWorker();
+  await describeStorage();
+  await renderEntries();
+  setConnectionState(navigator.onLine ? 'online' : 'offline');
+  await synchronizePending();
+  document.documentElement.dataset.appReady = 'true';
+}

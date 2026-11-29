@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Prumo e Rumo</title><style>.m{fill:#0F4C5C}.a{fill:#0F4C5C}@media (prefers-color-scheme:dark){.m{fill:#FFFFFF}.a{fill:#F2B705}}</style><path class="m" d="M8 4H20V40H40V30L60 46L40 62V52H8Z"/><rect class="a" x="28" y="24" width="8" height="8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="238" fill="#263945"/><g transform="translate(165 155) scale(3.4)"><defs><mask id="mic" maskUnits="userSpaceOnUse" x="-50" y="-50" width="300" height="300">
+<rect x="-50" y="-50" width="300" height="300" fill="#fff"/>
+<polygon points="41,22 71,22 71,160 56,188 41,160" fill="#000" stroke="#000" stroke-width="14" stroke-linejoin="round"/>
+<path d="M56 37 H98 A31 31 0 0 1 98 99 H56" stroke="#000" stroke-width="44" fill="none"/>
+</mask></defs>
+<g transform="translate(14 0) skewX(-10)">
+<g mask="url(#mic)" fill="none" stroke="#D0CAC1" stroke-width="30">
+<path d="M96 29 V178"/><path d="M96 44 H134 A31 31 0 0 1 134 106 H96"/><path d="M120 106 L160 178"/>
+</g>
+<polygon points="41,22 71,22 71,160 56,188 41,160" fill="#F5F3EF"/>
+<path d="M56 37 H98 A31 31 0 0 1 98 99 H66" stroke="#F5F3EF" stroke-width="30" fill="none"/>
+</g></g></svg>

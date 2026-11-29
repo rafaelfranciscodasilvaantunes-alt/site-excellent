@@ -1,6 +1,6 @@
 var e=`# Comece por aqui
 
-Este manual mostra o que cada pessoa vê na Plataforma de Obras e como fazer o trabalho do dia a dia pelo celular. As telas são do ambiente de demonstração e usam dados fictícios.
+Este manual mostra o que cada pessoa vê %MARCA_NO% e como fazer o trabalho do dia a dia pelo celular. As telas são do ambiente de demonstração e usam dados fictícios.
 
 ## Entrar
 

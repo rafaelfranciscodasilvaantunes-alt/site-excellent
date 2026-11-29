@@ -1,6 +1,6 @@
 // Suba o número a cada publicação que muda um arquivo do APP_SHELL. O cache abaixo
 // responde primeiro, e o celular só baixa a versão nova quando este arquivo muda.
-const CACHE_NAME = 'plataforma-obras-offline-v3';
+const CACHE_NAME = 'plataforma-obras-offline-v4';
 const APP_SHELL = [
   './',
   './index.html',

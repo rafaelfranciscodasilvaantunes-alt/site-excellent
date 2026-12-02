@@ -8,7 +8,7 @@ O gestor vê as obras em que trabalha. Ao abrir uma obra, encontra:
 - **Entrada de material**, para lançar notas fiscais por foto;
 - **Compras**, para cotar, aprovar dentro do seu limite, comprar e receber;
 - **Orçamento profissional**, **Montagem em campo** e **Documentos das equipes**;
-- **Ver como o cliente**, para conferir o que cada cliente vê.
+- **Quem acompanha esta obra**, para conferir o que cada cliente vê.
 
 ## O seu dia a dia, passo a passo
 
@@ -35,21 +35,18 @@ A tela **Material recebido** mostra quanto entrou em cada etapa. Se a nota for d
 4. Depois de aprovada, informe a previsão de entrega e toque em **Fazer a compra**.
 5. Quando o material chegar, digite quanto chegou de cada item e toque em **Registrar recebimento**.
 
-### Ver como o cliente
+### Conferir o que o cliente vê
 
-1. Abra a obra.
-2. Logo abaixo do nome da obra, em **Ver como o cliente**, escolha o cliente.
-3. A tela passa a mostrar só o que esse cliente vê, com o aviso "Você está vendo só o que este cliente vê".
-4. Para voltar, escolha **Visão da equipe**.
+1. Abra a obra e toque em **Quem acompanha esta obra**. Ali aparece cada cliente com acesso e o modelo que ele usa (os **Modelos do que o cliente vê**).
+2. Para ver a tela de verdade, entre com o **usuário cliente de teste** da obra (peça à diretoria). Ele vê só o que um cliente daquela obra vê.
+3. Saia do usuário de teste quando terminar.
 
 Use isso antes de uma reunião com o cliente ou quando ele disser que algo não aparece. Para mudar o que o cliente vê, fale com a diretoria. Em **Quem acompanha esta obra** você consulta, mas só a diretoria muda.
-
-![Ver como o cliente](imagens/gestor-ver-como-cliente.webp)
 
 ## Dúvidas comuns
 
 - **A nota não foi lida.** Tire outra foto com mais luz ou use **Ler o código** ou **Digitar**.
 - **Apareceu "Esta nota já foi lançada".** A mesma nota não entra duas vezes. Confira na lista **Notas recebidas nesta obra**.
 - **O botão Confirmar está desligado.** Falta escolher o centro de custo e a etapa de algum item.
-- **O cliente diz que não vê uma informação.** Use **Ver como o cliente**. Se não aparecer ali, só a diretoria pode liberar.
+- **O cliente diz que não vê uma informação.** Confira o modelo dele em **Quem acompanha esta obra** e entre com o usuário cliente de teste. Se não aparecer ali, só a diretoria pode liberar.
 `;export{e as default};

@@ -102,5 +102,5 @@ O ajuste vale só para esse cliente nessa obra. O modelo e as outras obras conti
 - **O cliente diz que não vê nada.** Confira em **Quem acompanha esta obra** se ele tem acesso e qual modelo está usando. Sem modelo, ele vê só o aviso "a construtora ainda não liberou".
 - **Mudei o modelo e outro cliente também mudou.** O modelo vale para todos que o usam. Para mudar só um cliente numa obra, use **Ver e ajustar**.
 - **As notas fiscais não aparecem para o cliente.** Elas só aparecem quando **Compras e materiais** está com fornecedor e valores.
-- **Quero ver a obra como o cliente.** Use **Ver como o cliente**, logo abaixo do nome da obra (veja a parte do gestor).
+- **Quero ver a obra como o cliente.** Entre com um **usuário cliente de teste** daquela obra (convide um e-mail de teste como cliente). Ele vê exatamente o que o modelo libera.
 `;export{e as default};

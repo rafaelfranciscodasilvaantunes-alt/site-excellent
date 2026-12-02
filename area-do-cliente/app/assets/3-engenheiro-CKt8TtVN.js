@@ -8,7 +8,7 @@ O engenheiro vê as obras em que trabalha. Ao abrir uma obra, encontra:
 - **Cronograma**, com o avanço de cada etapa;
 - **Entrada de material**, para lançar notas fiscais por foto;
 - **Compras**, **Montagem em campo**, **Ocorrências e segurança** e **Documentos das equipes**;
-- **Ver como o cliente**, para conferir o que cada cliente vê.
+- **Quem acompanha esta obra**, para conferir o que cada cliente vê.
 
 ## O seu dia a dia, passo a passo
 
@@ -33,20 +33,17 @@ Notas marcadas como **Nota interna** nunca aparecem para o cliente.
 
 Sem internet, a foto fica guardada no aparelho e a leitura acontece quando a internet voltar. Reenviar nunca duplica a nota.
 
-### Ver como o cliente
+### Conferir o que o cliente vê
 
-1. Abra a obra.
-2. Em **Ver como o cliente**, escolha o cliente.
+1. Abra a obra e toque em **Quem acompanha esta obra**. Ali aparece cada cliente com acesso e o modelo que ele usa.
+2. Para ver a tela de verdade, entre com o **usuário cliente de teste** da obra (peça à diretoria).
 3. Confira o que ele vê: avanço, diário publicado, fotos, materiais e o que mais estiver liberado.
-4. Para voltar, escolha **Visão da equipe**.
 
 Se faltar algo para o cliente, avise a diretoria. Só ela muda o que o cliente vê.
 
-![Ver como o cliente](imagens/gestor-ver-como-cliente.webp)
-
 ## Dúvidas comuns
 
-- **Publiquei o diário e o cliente não viu.** Use **Ver como o cliente**. Se o diário não aparecer ali, o cliente ainda não tem o diário liberado.
+- **Publiquei o diário e o cliente não viu.** Entre com o usuário cliente de teste. Se o diário não aparecer ali, o cliente ainda não tem o diário liberado.
 - **A nota não foi lida.** Tire outra foto com mais luz ou use **Ler o código** ou **Digitar**.
 - **O botão Confirmar está desligado.** Falta escolher o centro de custo e a etapa de algum item.
 `;export{e as default};

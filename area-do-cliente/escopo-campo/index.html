@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'none'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#263945" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Escopo da Obra" />
+    <title>Escopo da Obra · campo · Prumo e Rumo</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icone-app-arredondado.svg" type="image/svg+xml" />
+    <link
+      rel="apple-touch-icon"
+      href="./icone-app-quadrado-lojas-180px-iphone.png"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topo">
+        <img
+          class="topo-simbolo"
+          src="./simbolo-fundo-escuro.svg"
+          alt=""
+          width="36"
+          height="36"
+        />
+        <div class="topo-titulo">
+          <p class="topo-marca">Prumo e Rumo · Excellent</p>
+          <h1>
+            Escopo da Obra <span class="topo-campo">versão de campo</span>
+          </h1>
+        </div>
+        <output id="conexao" class="conexao" aria-live="polite">…</output>
+      </header>
+
+      <!-- LISTA -->
+      <main id="tela-lista" class="tela">
+        <p class="aviso-privacidade">
+          Os dados ficam <strong>só neste aparelho</strong>. Nada é enviado para
+          a internet. Ao fim de cada visita, toque em
+          <strong>Exportar</strong> e guarde o arquivo (backup).
+        </p>
+        <div class="acoes-lista">
+          <button id="btn-novo" type="button" class="primario">
+            + Novo escopo de obra
+          </button>
+          <label class="botao secundario">
+            Importar arquivo (.json)
+            <input
+              id="inp-importar"
+              type="file"
+              accept="application/json,.json"
+              hidden
+            />
+          </label>
+          <button id="btn-exportar-todos" type="button" class="secundario">
+            Exportar todos (backup)
+          </button>
+        </div>
+        <p id="msg-lista" class="mensagem" aria-live="polite"></p>
+        <p id="lista-vazia" class="vazio">
+          Nenhum escopo neste aparelho ainda.
+        </p>
+        <ol id="lista-escopos" class="lista-escopos"></ol>
+      </main>
+
+      <!-- EDITOR -->
+      <main id="tela-editor" class="tela" hidden>
+        <div class="barra-editor">
+          <button id="btn-voltar" type="button" class="secundario pequeno">
+            ‹ Lista
+          </button>
+          <strong id="ed-titulo" class="ed-titulo"></strong>
+          <span id="ed-salvo" class="ed-salvo" aria-live="polite"></span>
+        </div>
+        <div class="barra-acoes">
+          <label class="ir-para">
+            <span class="sr">Ir para a seção</span>
+            <select id="sel-secao"></select>
+          </label>
+          <button id="btn-imprimir" type="button" class="primario pequeno">
+            Imprimir PDF A4
+          </button>
+          <button id="btn-exportar" type="button" class="secundario pequeno">
+            Exportar
+          </button>
+          <button
+            id="btn-compartilhar"
+            type="button"
+            class="secundario pequeno"
+            hidden
+          >
+            Enviar…
+          </button>
+          <button id="btn-duplicar" type="button" class="secundario pequeno">
+            Duplicar como R01
+          </button>
+        </div>
+
+        <section
+          class="cartao cabecalho"
+          id="sec-cabecalho"
+          aria-labelledby="tit-cabecalho"
+        >
+          <h2 id="tit-cabecalho" class="secao-titulo">Cabeçalho</h2>
+          <div class="grade">
+            <label
+              >Nº do escopo
+              <input id="cab-numero" type="text" autocomplete="off"
+            /></label>
+            <label
+              >Revisão <input id="cab-revisao" type="text" readonly
+            /></label>
+            <label>Data <input id="cab-data" type="date" /></label>
+            <label>
+              Situação
+              <select id="cab-situacao"></select>
+            </label>
+          </div>
+          <p id="aviso-assinado" class="alerta" hidden>
+            Este escopo está <strong>assinado</strong> e não pode ser alterado.
+            Para mudar algo, use <strong>Duplicar como próxima revisão</strong>.
+          </p>
+          <div class="origem-padrao">
+            <p class="rotulo-pequeno">
+              Origem padrão dos dados (usada quando você preenche um campo;
+              toque em “origem” no campo para mudar):
+            </p>
+            <div class="grade">
+              <label
+                >Quem informou
+                <input
+                  id="op-quem"
+                  type="text"
+                  placeholder="Ex.: Sr. João (cliente)"
+              /></label>
+              <label
+                >Meio
+                <select id="op-meio"></select
+              ></label>
+              <label>Data <input id="op-data" type="date" /></label>
+            </div>
+          </div>
+        </section>
+
+        <fieldset id="formulario" class="formulario"></fieldset>
+      </main>
+    </div>
+
+    <!-- Diálogo: origem do dado -->
+    <dialog id="dlg-origem" class="dialogo">
+      <form method="dialog" id="frm-origem">
+        <h2>Origem do dado</h2>
+        <p id="origem-rotulo" class="rotulo-pequeno"></p>
+        <label>Quem informou <input id="og-quem" type="text" /></label>
+        <label
+          >Meio
+          <select id="og-meio"></select
+        ></label>
+        <label>Data <input id="og-data" type="date" /></label>
+        <div class="dialogo-acoes">
+          <button value="cancelar" class="secundario" formnovalidate>
+            Cancelar
+          </button>
+          <button value="ok" class="primario">Salvar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Diálogo: mandar para pendências -->
+    <dialog id="dlg-pendencia" class="dialogo">
+      <form method="dialog" id="frm-pendencia">
+        <h2>Mandar para pendências (N)</h2>
+        <p class="rotulo-pequeno">
+          Não foi informado? Não preencha por suposição. Escreva a pergunta para
+          o cliente.
+        </p>
+        <label>Pergunta <textarea id="pd-pergunta" rows="3"></textarea></label>
+        <label>Responsável <input id="pd-responsavel" type="text" /></label>
+        <label>Prazo <input id="pd-prazo" type="date" /></label>
+        <div class="dialogo-acoes">
+          <button value="cancelar" class="secundario" formnovalidate>
+            Cancelar
+          </button>
+          <button value="ok" class="primario">Criar pendência N</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Diálogo: duplicar como nova revisão -->
+    <dialog id="dlg-duplicar" class="dialogo">
+      <form method="dialog" id="frm-duplicar">
+        <h2 id="dup-titulo">Duplicar como R01</h2>
+        <p class="rotulo-pequeno">
+          A revisão atual fica guardada como está. A nova começa igual, para
+          você alterar.
+        </p>
+        <label
+          >O que mudou (obrigatório)
+          <textarea id="dup-mudou" rows="3"></textarea>
+        </label>
+        <label>Pedido por <input id="dup-pedido" type="text" /></label>
+        <label
+          >Impacto em prazo / custo <input id="dup-impacto" type="text"
+        /></label>
+        <p id="dup-erro" class="mensagem erro" hidden>Escreva o que mudou.</p>
+        <div class="dialogo-acoes">
+          <button value="cancelar" class="secundario" formnovalidate>
+            Cancelar
+          </button>
+          <button value="ok" class="primario">Criar revisão</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Documento para impressão (preenchido na hora de imprimir) -->
+    <div id="impressao" class="impressao" aria-hidden="true"></div>
+  </body>
+</html>

@@ -306,6 +306,31 @@ section{padding:112px 0}
 .js .reveal.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.btn,.work img,.expertise-card{transition:none}}
 
+
+/* Sistemas Prumo e Rumo (EXC-267) */
+.sistemas{background:var(--paper);padding:88px 0}
+.sistemas .section-head{margin-bottom:36px}
+.sistemas-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.sistema{display:flex;flex-direction:column;gap:16px;min-height:290px;padding:30px 28px;border-radius:18px;color:var(--white);transition:transform .2s,box-shadow .2s}
+.sistema:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.sistema-obras{background:#263945}
+.sistema-premoldados{background:#A84B25}
+.sistema-topo{display:flex;align-items:center;gap:16px}
+.sistema-icone{width:62px;height:62px;flex:0 0 auto;display:grid;place-items:center;border-radius:50%}
+.sistema-obras .sistema-icone{background:#405665}
+.sistema-premoldados .sistema-icone{background:#C76A43}
+.sistema-icone svg{width:38px;height:38px}
+.sistema-marca{display:block;font-size:.74rem;font-weight:800;letter-spacing:.16em}
+.sistema-nome{display:block;font-family:'Montserrat',sans-serif;font-size:clamp(1.7rem,3vw,2.25rem);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.sistema-frase{max-width:44ch;font-size:1rem}
+.sistema-rodape{margin-top:auto}
+.sistema-chamada{min-height:48px;display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;background:var(--white);font-weight:800;font-size:.92rem}
+.sistema-obras .sistema-chamada{color:#263945}
+.sistema-premoldados .sistema-chamada{color:#A84B25}
+.sistema-selo{display:inline-block;margin-top:8px;padding:3px 11px;border:1.5px solid var(--white);border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:760px){.sistemas{padding:64px 0}.sistemas-grid{grid-template-columns:1fr}.sistema{min-height:0;padding:26px 22px}}
+@media (prefers-reduced-motion:reduce){.sistema{transition:none}}
+
 /* Responsivo */
 @media (max-width:1160px){
   .header-cta{display:none}.nav .btn{display:inline-flex;margin-left:8px}.nav{gap:20px}
@@ -349,7 +374,7 @@ section{padding:112px 0}
   <div class="container">
     <a class="brand" href="#inicio" aria-label="Excellent Soluções — início"><span class="brand-logo" aria-hidden="true"></span><span class="sr-only">Excellent Soluções</span></a>
     <nav class="nav" id="nav" aria-label="Navegação principal">
-      <a href="#inicio" class="active">Início</a><a href="#atuacao">Atuação</a><a href="#sobre">Sobre</a><a href="#obras">Obras</a><a href="#clientes" hidden>Clientes</a><a href="#contato">Contato</a><a href="area-do-cliente/" class="client-area">Área do Cliente</a>
+      <a href="#inicio" class="active">Início</a><a href="#atuacao">Atuação</a><a href="#sobre">Sobre</a><a href="#obras">Obras</a><a href="#sistemas">Sistemas</a><a href="#clientes" hidden>Clientes</a><a href="#contato">Contato</a><a href="area-do-cliente/" class="client-area">Área do Cliente</a>
       <a href="#contato" class="btn btn-gold js-wa" data-msg="Olá! Gostaria de apresentar um projeto à Excellent Soluções.">Avaliar meu projeto</a>
     </nav>
     <a href="#contato" class="btn btn-gold header-cta js-wa" data-msg="Olá! Gostaria de apresentar um projeto à Excellent Soluções.">Avaliar meu projeto</a>
@@ -371,6 +396,24 @@ section{padding:112px 0}
         <p class="hero-note">Informe o tipo de obra, a cidade e o prazo estimado para iniciarmos a conversa.</p>
       </div>
       <aside class="hero-aside" aria-label="Áreas de atuação"><span class="label">Atuação principal</span><ul class="sector-list"><li>Industrial</li><li>Comercial</li><li>Logística</li><li>Frigorífica</li><li>Corporativa</li></ul></aside>
+    </div>
+  </section>
+
+  <section class="sistemas" id="sistemas" aria-labelledby="titulo-sistemas">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Sistemas Prumo e Rumo</span><h2 id="titulo-sistemas">Sistemas de gestão para o seu tipo de trabalho.</h2><p>Escolha o seu. Cada um tem a sua página, o seu atendimento e os seus planos.</p></div>
+      <div class="sistemas-grid">
+        <a class="sistema sistema-obras" href="obras/">
+          <span class="sistema-topo"><span class="sistema-icone"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(4 0) skewX(-10)" fill="#fff"><rect x="6" y="8" width="36" height="5"/><rect x="6" y="22" width="36" height="5"/><rect x="6" y="36" width="36" height="5"/><rect x="10" y="8" width="5" height="33"/><rect x="33" y="8" width="5" height="33"/></g></svg></span><span><span class="sistema-marca">PRUMO E RUMO</span><strong class="sistema-nome">Obras</strong></span></span>
+          <span class="sistema-frase">Gestão de obras para construtoras: equipes, compras, diário e medições.</span>
+          <span class="sistema-rodape"><span class="sistema-chamada">Conhecer Obras →</span></span>
+        </a>
+        <a class="sistema sistema-premoldados" href="premoldados/">
+          <span class="sistema-topo"><span class="sistema-icone"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(4 0) skewX(-10)"><path d="M9 22 V41 H39 V22" fill="none" stroke="#fff" stroke-width="6"/><rect x="17" y="4" width="14" height="30" fill="#fff"/></g></svg></span><span><span class="sistema-marca">PRUMO E RUMO</span><strong class="sistema-nome">Pré-moldados</strong><span class="sistema-selo">Em breve</span></span></span>
+          <span class="sistema-frase">Gestão da fábrica de pré-moldados: peças, produção, pátio e expedição.</span>
+          <span class="sistema-rodape"><span class="sistema-chamada">Conhecer Pré-moldados →</span></span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -486,7 +529,7 @@ section{padding:112px 0}
 
 <footer class="footer">
   <div class="container">
-    <div class="footer-grid"><div class="footer-brand"><a class="brand" href="#inicio" aria-label="Excellent Soluções — início"><span class="brand-logo" aria-hidden="true"></span><span class="sr-only">Excellent Soluções</span></a><p>Conectando soluções. Construindo resultados em ambientes industriais, comerciais, logísticos, frigoríficos e corporativos.</p></div><div><h4>Navegação</h4><ul><li><a href="#atuacao">Atuação</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#obras">Obras</a></li><li><a href="#clientes" hidden>Clientes</a></li><li><a href="#contato">Contato</a></li><li><a href="area-do-cliente/">Área do Cliente</a></li></ul></div><div><h4>Contato</h4><ul><li data-config-field="whatsapp" hidden><a href="#contato" class="js-wa js-wa-label" data-msg="Olá! Vim pelo site da Excellent Soluções."></a></li><li data-config-field="email" hidden><a href="#contato" class="js-email"></a></li><li data-config-field="address" hidden><a href="#contato" class="js-address"></a></li></ul></div></div>
+    <div class="footer-grid"><div class="footer-brand"><a class="brand" href="#inicio" aria-label="Excellent Soluções — início"><span class="brand-logo" aria-hidden="true"></span><span class="sr-only">Excellent Soluções</span></a><p>Conectando soluções. Construindo resultados em ambientes industriais, comerciais, logísticos, frigoríficos e corporativos.</p></div><div><h4>Navegação</h4><ul><li><a href="#atuacao">Atuação</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#obras">Obras</a></li><li><a href="#sistemas">Sistemas</a></li><li><a href="#clientes" hidden>Clientes</a></li><li><a href="#contato">Contato</a></li><li><a href="area-do-cliente/">Área do Cliente</a></li></ul></div><div><h4>Contato</h4><ul><li data-config-field="whatsapp" hidden><a href="#contato" class="js-wa js-wa-label" data-msg="Olá! Vim pelo site da Excellent Soluções."></a></li><li data-config-field="email" hidden><a href="#contato" class="js-email"></a></li><li data-config-field="address" hidden><a href="#contato" class="js-address"></a></li></ul></div></div>
     <div class="footer-bottom"><span>© <span id="year"></span> Excellent Soluções. Todos os direitos reservados.</span><a href="https://www.excellentsolucoes.com.br">www.excellentsolucoes.com.br</a></div>
   </div>
 </footer>

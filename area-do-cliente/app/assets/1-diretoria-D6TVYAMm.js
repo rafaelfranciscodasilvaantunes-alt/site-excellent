@@ -61,7 +61,7 @@ Use **Ver como o e-mail chega** para conferir o resultado antes de agendar.
 
 O cliente começa sem ver nada. Só a diretoria libera o que ele vê, e cada mudança fica registrada.
 
-**Os modelos.** Um modelo é uma lista pronta do que o cliente vê: avanço e cronograma, diário, fotos, pendências, compras e materiais, notas fiscais, custos, medições e relatórios. Já vêm prontos, por exemplo, **Dono da obra, preço fechado**, **Administração por percentual**, **Administração por valor fixo**, **Gerenciamento** e **Indústria de pré-moldados**.
+**Os modelos.** Um modelo é uma lista pronta do que o cliente vê: avanço e cronograma, diário, fotos, pendências, compras e materiais, notas fiscais, custos, medições e relatórios. Já vêm prontos, por exemplo, **Dono da obra, preço fechado**, **Administração por percentual**, **Administração por valor fixo**, e **Gerenciamento**. Para um fornecedor que acompanha a obra, crie um modelo seu, como **Fornecedor parceiro**.
 
 1. Abra uma obra e toque em **Modelos do que o cliente vê**.
 2. Para mudar um modelo, toque em **Editar**, ajuste cada item e salve. A mudança vale para todos os clientes que usam esse modelo.

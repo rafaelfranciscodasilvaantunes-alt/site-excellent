@@ -13,9 +13,12 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Excellent Soluções">
+  <link rel="icon" href="/assets/excellent/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/excellent/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap"></noscript>
   <style>
     :root {
       --black: #070707;
@@ -131,7 +134,7 @@
     .footer ul { display: grid; gap: 10px; list-style: none; font-size: .86rem; }
     .footer a:hover { color: var(--gold-soft); }
     .footer-bottom { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 21px 0; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .76rem; }
-    .footer-bottom a { color: var(--gold-soft); }
+    .footer-bottom a { color: var(--gold-soft); display: inline-block; padding: 4px 0; }
 
     @media (max-width: 980px) {
       :root { --header-h: 82px; }
@@ -216,7 +219,7 @@
           <p class="access-status" id="accessStatus" role="status" aria-live="polite">Acesso liberado em breve.</p>
         </form>
         <div class="divider">ou conheça agora</div>
-        <a class="btn btn-gold demo-link" href="demo/?apresentacao=1">Ver demonstração do sistema</a>
+        <a class="btn btn-gold demo-link" href="/demonstracao/">Ver demonstração do sistema</a>
         <p class="privacy-note">Esta tela não coleta nem envia e-mail ou senha.</p>
       </section>
     </div>
@@ -245,7 +248,8 @@
           <h3>Clientes</h3>
           <ul>
             <li><a href="./" aria-current="page">Área do Cliente</a></li>
-            <li><a href="demo/?apresentacao=1">Demonstração do sistema</a></li>
+            <li><a href="/demonstracao/">Demonstração do sistema</a></li>
+            <li><a href="mailto:suporte@excellentsolucoes.com.br">suporte@excellentsolucoes.com.br</a></li>
           </ul>
         </div>
       </div>

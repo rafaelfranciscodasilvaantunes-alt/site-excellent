@@ -11,12 +11,12 @@ Este manual mostra o que cada pessoa vê %MARCA_NO% e como fazer o trabalho do d
 
 Cada pessoa entra com o próprio e-mail e só vê as obras em que trabalha.
 
-## A faixa de conexão
+## A conexão
 
-No alto da tela, a faixa mostra se o que você fez já foi enviado:
+No alto da tela, ao lado do botão Ajuda, um ícone de nuvem mostra a conexão. Com internet e tudo salvo, fica só o ícone. Uma faixa aparece só quando é preciso:
 
-- **Online · Tudo atualizado:** tudo já foi enviado.
-- **Sem internet:** continue trabalhando. O que ficou pendente vai sozinho quando a internet voltar.
+- **Sem internet** (faixa amarela): continue trabalhando. O que ficou guardado no aparelho vai sozinho quando a internet voltar.
+- **Enviando** (faixa azul): o app está enviando o que ficou guardado.
 - **Aguardando envio:** não saia da conta e não apague os dados do aparelho até a fila terminar.
 
 ## O botão Ajuda

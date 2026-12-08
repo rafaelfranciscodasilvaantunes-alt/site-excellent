@@ -42,7 +42,7 @@ Para corrigir um custo já aprovado, toque em **Corrigir**, refaça o lançament
 
 ## Dúvidas comuns
 
-- **Estou sem internet.** Faça o apontamento normalmente. Depois, confira se a faixa voltou para **Tudo atualizado**.
+- **Estou sem internet.** Faça o apontamento normalmente. Depois, confira se a faixa amarela sumiu e ficou só o ícone de nuvem no alto da tela.
 - **Enviei algo errado.** Use **Corrigir** ou fale com quem aprova. O lançamento anterior fica guardado.
 - **Não vejo um botão.** O seu perfil pode não ter essa ação. Fale com o gestor da obra.
 `;export{e as default};

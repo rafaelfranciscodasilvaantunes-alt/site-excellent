@@ -20,7 +20,7 @@ O campo vê as obras em que trabalha e o que precisa para registrar o dia:
 5. Se for um recado só para a equipe, marque **Nota interna**. O cliente não verá esse texto.
 6. Em **Fotos**, escolha uma ou mais imagens.
 7. Toque em **Salvar apontamento**.
-8. No fim do dia, confira o resumo e toque em **Enviar para revisão**.
+8. No fim do dia, confira o resumo e veja se aparece **Tudo enviado**. Quem envia o diário para revisão e o publica é o engenheiro, o gestor ou a diretoria da obra.
 
 ![O diário de hoje no celular](imagens/campo-diario.webp)
 

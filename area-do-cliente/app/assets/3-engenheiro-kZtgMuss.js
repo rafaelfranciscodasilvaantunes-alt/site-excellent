@@ -17,7 +17,9 @@ O engenheiro vê as obras em que trabalha. Ao abrir uma obra, encontra:
 1. Abra a obra e toque em **Diário de hoje**.
 2. Confira os apontamentos enviados pelo campo: equipe, horas, quantidade feita e fotos.
 3. Corrija o que for preciso. A correção não apaga o lançamento anterior; o sistema guarda o histórico.
-4. Toque em **Publicar diário**.
+4. Toque em **Enviar para revisão** e, depois de conferir, em **Publicar diário**. Quem assina é você, com o seu login.
+5. Se algum registro do dia ainda estiver esperando internet, a publicação espera: a tela diz quantos faltam enviar.
+6. Para corrigir um diário já publicado, toque em **Retificar (nova versão)**. A versão publicada fica guardada, e o cliente passa a ver a nova quando você a publicar.
 
 Notas marcadas como **Nota interna** nunca aparecem para o cliente.
 

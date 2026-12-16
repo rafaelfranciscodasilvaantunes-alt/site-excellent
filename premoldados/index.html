@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#A84B25">
-<title>Prumo e Rumo · Pré-moldados | Gestão da montagem de estruturas pré-moldadas</title>
-<meta name="description" content="Para quem monta estruturas pré-moldadas: equipe, equipamentos, compras, peças recebidas e diário de obra. Em breve. Entre na lista de interesse.">
+<title>Prumo e Rumo · Pré-moldados | Cada pilar, cada guindaste e cada dia de montagem em tempo real</title>
+<meta name="description" content="Controle cada pilar, cada guindaste e cada dia de montagem em tempo real — sem planilha e sem foto perdida no WhatsApp. Teste a demonstração agora, sem cadastro, e calcule quanto custa um dia de guindaste parado.">
 <link rel="canonical" href="https://www.excellentsolucoes.com.br/premoldados/">
-<meta property="og:title" content="Prumo e Rumo · Pré-moldados | Gestão da montagem de estruturas pré-moldadas">
-<meta property="og:description" content="Para quem monta estruturas pré-moldadas: equipe, equipamentos, compras, peças recebidas e diário de obra. Em breve. Entre na lista de interesse.">
+<meta property="og:title" content="Prumo e Rumo · Pré-moldados | Cada pilar, cada guindaste e cada dia de montagem em tempo real">
+<meta property="og:description" content="Sem planilha e sem foto perdida no WhatsApp. Teste a demonstração agora, sem cadastro, e calcule quanto custa um dia de guindaste parado.">
 <meta property="og:url" content="https://www.excellentsolucoes.com.br/premoldados/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -19,13 +19,14 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;display=swap"></noscript>
 <style>
-:root{--cor:#A84B25;--cor-circ:#C76A43;--cor-clara:#F2D9CC;--fundo:#F5F3EF;--broto:#D0CAC1;--texto:#33312E;--cinza:#5F5C57;--linha:#E2DDD4;--branco:#fff;--container:1120px;--header-h:72px}
+:root{--cor:#A84B25;--cor-escura:#7F3519;--cor-circ:#C76A43;--cor-clara:#F2D9CC;--fundo:#F5F3EF;--broto:#D0CAC1;--texto:#33312E;--cinza:#5F5C57;--linha:#E2DDD4;--branco:#fff;--ok:#2F6B45;--ok-claro:#DCEBDF;--atencao:#8A5A00;--atencao-claro:#F7E7C2;--alerta:#A3261B;--alerta-claro:#F6D6D2;--container:1120px;--header-h:72px}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px)}
 body{font-family:Montserrat,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
 h1,h2,h3{line-height:1.15;letter-spacing:-.02em;color:var(--texto)}
 p{max-width:68ch}
 svg{display:block}
@@ -34,6 +35,7 @@ svg{display:block}
 .skip-link{position:fixed;left:16px;top:-80px;z-index:999;background:var(--branco);color:var(--cor);padding:12px 18px;font-weight:800;border:2px solid var(--cor)}
 .skip-link:focus{top:12px}
 :focus-visible{outline:3px solid var(--cor);outline-offset:3px}
+.abertura :focus-visible{outline-color:var(--branco)}
 .topo{position:sticky;top:0;z-index:50;height:var(--header-h);background:var(--cor);color:var(--branco)}
 .topo .container{height:100%;display:flex;align-items:center;gap:16px}
 .marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--branco);font-weight:800;font-size:1.05rem;white-space:nowrap}
@@ -43,65 +45,196 @@ svg{display:block}
 .menu{display:flex;gap:22px;margin-left:auto}
 .menu a{color:var(--branco);text-decoration:none;font-weight:600;font-size:.9rem;padding:10px 0}
 .menu a:hover{text-decoration:underline;text-underline-offset:6px}
-.abertura{background:var(--cor);color:var(--branco);padding:56px 0 72px}
-.abertura h1{color:var(--branco);font-size:clamp(2rem,5vw,3.4rem);font-weight:800;max-width:18ch;margin-bottom:18px}
-.abertura .frase{font-size:clamp(1.02rem,1.6vw,1.2rem);max-width:56ch;margin-bottom:30px}
-.selo{display:inline-block;margin-bottom:18px;padding:5px 12px;border:1.5px solid var(--branco);border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+
+/* ---------- abertura ---------- */
+.abertura{background:var(--cor);color:var(--branco);padding:40px 0 56px}
+.abertura .container{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.abertura h1{color:var(--branco);font-size:clamp(1.75rem,4.4vw,3rem);font-weight:800;max-width:22ch;margin-bottom:16px}
+.abertura .frase{font-size:clamp(1rem,1.5vw,1.15rem);max-width:52ch;margin-bottom:24px}
+.selo{display:inline-block;margin-bottom:16px;padding:5px 12px;border:1.5px solid var(--branco);border-radius:999px;font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
-.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;border:2px solid transparent;font-weight:800;font-size:.95rem;text-decoration:none;cursor:pointer}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;border:2px solid transparent;font-weight:800;font-size:.95rem;text-decoration:none;cursor:pointer;text-align:center}
 .btn-claro{background:var(--branco);color:var(--cor)}
 .btn-contorno{border-color:var(--branco);color:var(--branco);background:transparent}
-.btn-cor{background:var(--cor);color:var(--branco);width:100%}
-.btn:hover{filter:brightness(1.08)}
+.btn-cor{background:var(--cor);color:var(--branco)}
+.btn-largo{width:100%}
+.btn-gigante{min-height:62px;padding:16px 30px;font-size:1.08rem;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.btn-gigante svg{width:22px;height:22px}
+.btn:hover{filter:brightness(1.06)}
+.nota-btn{margin-top:10px;font-size:.82rem;opacity:.92}
+
+/* ---------- mini demonstração (celular) ---------- */
+.celular{width:100%;max-width:380px;margin-inline:auto;background:#22201E;border-radius:34px;padding:12px;box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.tela{background:var(--fundo);color:var(--texto);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;height:560px}
+.tela-topo{background:var(--cor-escura);color:var(--branco);padding:12px 16px 10px}
+.tela-topo small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.tela-topo strong{font-size:.95rem}
+.ficticio{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.18);font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:2px}
+.abas{display:grid;grid-template-columns:repeat(4,1fr);background:var(--branco);border-bottom:1px solid var(--linha)}
+.abas button{min-height:46px;border:0;background:none;font-size:.74rem;font-weight:700;color:var(--cinza);border-bottom:3px solid transparent}
+.abas button[aria-selected="true"]{color:var(--cor);border-bottom-color:var(--cor)}
+.painel-aba{flex:1;overflow-y:auto;padding:14px;font-size:.84rem;-webkit-overflow-scrolling:touch}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.kpi{background:var(--branco);border:1px solid var(--linha);border-radius:12px;padding:10px}
+.kpi b{display:block;font-size:1.25rem;line-height:1.1}
+.kpi span{font-size:.72rem;color:var(--cinza)}
+.kpi.parado b{color:var(--alerta)}
+.barra{height:8px;border-radius:99px;background:var(--linha);margin-top:6px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--ok);border-radius:99px}
+.titulo-lista{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);margin:4px 0 8px}
+.alertas{list-style:none;display:grid;gap:8px}
+.alerta-item button{width:100%;text-align:left;border:1px solid var(--linha);border-left:5px solid var(--alerta);background:var(--branco);border-radius:10px;padding:10px 12px;font-size:.82rem;font-weight:700;display:block}
+.alerta-item.atencao button{border-left-color:var(--atencao)}
+.alerta-item.info button{border-left-color:var(--ok)}
+.alerta-item .det{display:block;margin-top:6px;font-weight:500;color:var(--cinza)}
+.alerta-item .quando{display:block;font-size:.7rem;font-weight:600;color:var(--cinza)}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.filtros button{min-height:34px;padding:4px 10px;border-radius:999px;border:1px solid var(--linha);background:var(--branco);font-size:.72rem;font-weight:700}
+.filtros button[aria-pressed="true"]{background:var(--texto);color:var(--branco);border-color:var(--texto)}
+.pecas{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;list-style:none;margin-bottom:10px}
+.pecas button{width:100%;aspect-ratio:1;border-radius:7px;border:0;font-size:.6rem;font-weight:800;display:grid;place-items:center;padding:0}
+.st-montada{background:var(--ok);color:var(--branco)}
+.st-recebida{background:var(--atencao-claro);color:var(--atencao)}
+.st-fabrica{background:var(--linha);color:var(--cinza)}
+.st-avaria{background:var(--alerta);color:var(--branco)}
+.pecas button.apagada{opacity:.18}
+.pecas button[aria-pressed="true"]{outline:3px solid var(--texto);outline-offset:1px}
+.legenda{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.68rem;color:var(--cinza);margin-bottom:10px;list-style:none}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.ficha{background:var(--branco);border:1px solid var(--linha);border-radius:10px;padding:10px 12px;font-size:.8rem;min-height:64px}
+.ficha b{display:block}
+.dias{list-style:none;display:grid;gap:6px;margin-bottom:12px}
+.dias li{display:grid;grid-template-columns:54px 1fr;gap:8px;align-items:center;font-size:.76rem}
+.dias .faixa{height:24px;border-radius:6px;display:flex;align-items:center;padding:0 8px;font-size:.7rem;font-weight:700}
+.faixa.op{background:var(--ok-claro);color:var(--ok)}
+.faixa.par{background:var(--alerta-claro);color:var(--alerta)}
+.custo-box{background:var(--alerta-claro);color:var(--alerta);border-radius:10px;padding:10px 12px;font-weight:700;font-size:.82rem}
+.diario{background:var(--branco);border:1px solid var(--linha);border-radius:12px;padding:12px}
+.diario dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.78rem;margin-bottom:10px}
+.diario dt{font-weight:800}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:10px 0}
+.fotos span{aspect-ratio:1;border-radius:6px;background:linear-gradient(135deg,var(--broto),var(--linha));display:grid;place-items:center;font-size:.6rem;font-weight:700;color:var(--cinza)}
+.audio{display:flex;gap:8px;align-items:flex-start;background:var(--fundo);border-radius:10px;padding:8px 10px;font-size:.76rem}
+.audio b{white-space:nowrap}
+.tela-rodape{background:var(--branco);border-top:1px solid var(--linha);padding:10px 14px;font-size:.7rem;color:var(--cinza);text-align:center}
+.tela-rodape a{color:var(--cor);font-weight:800}
+
+/* ---------- blocos ---------- */
 section.bloco{padding:64px 0}
 section.bloco.alt{background:var(--branco)}
-.cabeca{margin-bottom:30px}
+.cabeca{margin-bottom:28px}
 .olho{display:block;margin-bottom:8px;color:var(--cor);font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .planos .olho{color:var(--texto)}
-.cabeca h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin-bottom:10px}
+.cabeca h2{font-size:clamp(1.5rem,3.4vw,2.3rem);margin-bottom:10px}
 .cabeca p{color:var(--cinza)}
 .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none}
 .cartao{background:var(--branco);border:1px solid var(--linha);border-top:4px solid var(--cor);border-radius:12px;padding:22px 20px}
 .alt .cartao{background:var(--fundo)}
 .cartao h3{font-size:1.05rem;margin-bottom:6px}
 .cartao p{color:var(--cinza);font-size:.95rem}
-.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;counter-reset:passo}
-.passos li{counter-increment:passo;padding:22px 20px;border-radius:12px;background:var(--cor-clara)}
-.passos li::before{content:counter(passo);display:grid;place-items:center;width:36px;height:36px;margin-bottom:12px;border-radius:50%;background:var(--cor);color:var(--branco);font-weight:800}
-.passos h3{font-size:1.05rem;margin-bottom:6px}
-.passos p{font-size:.95rem}
+
+/* ---------- calculadora ---------- */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.calc-form{background:var(--fundo);border:1px solid var(--linha);border-radius:16px;padding:22px}
+.calc-form .exemplo{font-size:.8rem;color:var(--cinza);margin-bottom:14px}
+.campo{margin-bottom:14px}
+.campo label{display:block;margin-bottom:6px;font-size:.88rem;font-weight:700}
+.campo .dica{display:block;font-size:.76rem;font-weight:500;color:var(--cinza)}
+.campo input,.campo select,.campo textarea{width:100%;min-height:50px;padding:11px 12px;border:1px solid #9F9A91;border-radius:8px;background:var(--branco);font-size:1rem}
+.campo textarea{min-height:96px;resize:vertical}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:3px solid var(--cor-clara);border-color:var(--cor)}
+.prefixo{position:relative}
+.prefixo span{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-weight:700;color:var(--cinza)}
+.prefixo input{padding-left:40px}
+.resultado{background:var(--texto);color:var(--branco);border-radius:16px;padding:24px}
+.resultado .linha{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:.92rem}
+.resultado .linha b{white-space:nowrap}
+.resultado .grande{padding:6px 0 16px}
+.resultado .grande span{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.resultado .grande b{display:block;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;color:#FFD9C7}
+.veredito{margin-top:18px;padding:16px;border-radius:12px;background:var(--cor);font-weight:800;font-size:1.08rem;line-height:1.35}
+.veredito small{display:block;margin-top:6px;font-weight:600;font-size:.8rem;opacity:.92}
+.privado{margin-top:12px;font-size:.78rem;opacity:.85}
+
+/* ---------- antes x depois ---------- */
+.comparar{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lado{border-radius:16px;padding:20px;position:relative}
+.lado h3{font-size:1.1rem;margin-bottom:4px}
+.lado .sub{font-size:.85rem;margin-bottom:14px}
+.lado.antes{background:#E9E6E1;color:var(--texto)}
+.lado.antes .sub{color:var(--cinza)}
+.lado.depois{background:var(--branco);border:2px solid var(--cor)}
+.lado .rotulo{position:absolute;top:-12px;left:20px;padding:3px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.antes .rotulo{background:var(--cinza);color:var(--branco)}
+.depois .rotulo{background:var(--cor);color:var(--branco)}
+.chat{background:#DAD6CF;border-radius:12px;padding:10px;display:grid;gap:6px;font-size:.8rem}
+.chat-topo{display:flex;justify-content:space-between;font-weight:800;font-size:.78rem;padding:2px 4px 6px;border-bottom:1px solid rgba(0,0,0,.08)}
+.chat-topo span{font-weight:600;color:var(--cinza)}
+.msg{max-width:86%;background:var(--branco);border-radius:10px;padding:6px 10px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.msg.eu{justify-self:end;background:#F1EEE8}
+.msg i{display:block;font-style:normal;font-size:.66rem;font-weight:700;color:var(--cinza)}
+.msg .falha{color:var(--alerta);font-weight:700}
+.onda{height:14px;background:repeating-linear-gradient(90deg,var(--cinza) 0 2px,transparent 2px 5px);opacity:.5;border-radius:2px}
+.planilha{margin-top:10px;background:var(--branco);border-radius:10px;overflow:hidden;font-size:.72rem}
+.planilha-topo{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;background:#CFCAC2;font-weight:700}
+.planilha-topo span{color:var(--alerta)}
+.planilha table{width:100%;border-collapse:collapse}
+.planilha td,.planilha th{border:1px solid var(--linha);padding:4px 6px;text-align:left}
+.planilha th{background:var(--fundo)}
+.riscado{text-decoration:line-through;color:var(--cinza)}
+.dores{list-style:none;display:grid;gap:6px;margin-top:14px;font-size:.86rem}
+.dores li{padding-left:22px;position:relative}
+.dores li::before{content:"✕";position:absolute;left:2px;color:var(--alerta);font-weight:800}
+.ganhos li::before{content:"✓";color:var(--ok)}
+.mini-painel{border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+.mini-painel .tela-topo{padding:10px 14px}
+.mini-painel .corpo{padding:12px;background:var(--fundo)}
+
+/* ---------- planos / contato ---------- */
 .planos{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding:28px;border-radius:16px;background:var(--cor-clara)}
 .planos h2{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:10px}
 .planos ul{list-style:none;display:grid;gap:8px}
 .planos li{padding-left:24px;position:relative}
 .planos li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:2px;background:var(--cor);transform:skewX(-10deg)}
+.faixa-cta{background:var(--cor);color:var(--branco);padding:44px 0;text-align:center}
+.faixa-cta h2{color:var(--branco);font-size:clamp(1.4rem,3.2vw,2rem);margin:0 auto 18px;max-width:30ch}
+.faixa-cta .acoes{justify-content:center}
 .contato-grade{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:start}
 .canais{list-style:none;display:grid;gap:10px;margin-top:18px}
 .canais a{display:inline-block;padding:6px 0;font-weight:700;color:var(--cor)}
 .form{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:24px}
-.campo{margin-bottom:14px}
-.campo label{display:block;margin-bottom:6px;font-size:.85rem;font-weight:700}
-.campo input,.campo select,.campo textarea{width:100%;min-height:48px;padding:11px 12px;border:1px solid #9F9A91;border-radius:8px;background:var(--branco)}
-.campo textarea{min-height:96px;resize:vertical}
-.campo input:focus,.campo select:focus,.campo textarea:focus{outline:3px solid var(--cor-clara);border-color:var(--cor)}
 .aviso{margin-top:12px;font-size:.8rem;color:var(--cinza)}
 .estado{margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--cor-clara);font-size:.9rem;font-weight:700}
 .estado a{color:var(--cor)}
 .rodape{padding:32px 0 40px;background:#22201E;color:#E9E5DD;font-size:.88rem}
 .rodape .container{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
 .rodape a{display:inline-block;padding:6px 0;color:var(--branco)}
+
+.abertura .container>*,.calc>*,.comparar>*,.contato-grade>*,.planos>*{min-width:0}
+/* barra fixa no celular */
+.barra-fixa{display:none}
+
 @media (max-width:860px){
   .menu{display:none}
-  .grade,.passos{grid-template-columns:1fr}
-  .planos,.contato-grade{grid-template-columns:1fr}
+  .abertura .container,.calc,.comparar,.planos,.contato-grade{grid-template-columns:1fr}
+  .grade{grid-template-columns:1fr}
+  .abertura{padding:28px 0 44px}
+  .acoes .btn{width:100%}
+  .tela{height:520px}
+  .barra-fixa{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(245,243,239,.96);border-top:1px solid var(--linha);transform:translateY(110%);transition:transform .2s}
+  .barra-fixa.visivel{transform:none}
+  .barra-fixa .btn{width:100%;min-height:52px}
+  body{padding-bottom:0}
+  .rodape{padding-bottom:96px}
 }
 @media (max-width:420px){
   .marca span{font-size:.95rem}
   .etiqueta{font-size:.66rem;padding-right:10px}
-  .abertura{padding:40px 0 56px}
   section.bloco{padding:48px 0}
+  .celular{padding:8px;border-radius:28px}
+  .tela{border-radius:20px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.barra-fixa{transition:none}}
 </style>
 </head>
 <body>
@@ -110,34 +243,219 @@ section.bloco.alt{background:var(--branco)}
   <div class="container">
     <a class="marca" href="./" aria-label="Prumo e Rumo · Pré-moldados, início"><svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><defs><mask id="mpremoldados" maskUnits="userSpaceOnUse" x="-50" y="-50" width="300" height="300"><rect x="-50" y="-50" width="300" height="300" fill="#fff"/><polygon points="41,22 71,22 71,160 56,188 41,160" fill="#000" stroke="#000" stroke-width="14" stroke-linejoin="round"/><path d="M56 37 H98 A31 31 0 0 1 98 99 H56" stroke="#000" stroke-width="44" fill="none"/></mask></defs><g transform="translate(14 0) skewX(-10)"><g mask="url(#mpremoldados)" fill="none" stroke="#D0CAC1" stroke-width="30"><path d="M96 29 V178"/><path d="M96 44 H134 A31 31 0 0 1 134 106 H96"/><path d="M120 106 L160 178"/></g><polygon points="41,22 71,22 71,160 56,188 41,160" fill="#F5F3EF"/><path d="M56 37 H98 A31 31 0 0 1 98 99 H66" stroke="#F5F3EF" stroke-width="30" fill="none"/></g></svg><span>Prumo e Rumo</span></a>
     <span class="etiqueta"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(4 0) skewX(-10)"><path d="M9 22 V41 H39 V22" fill="none" stroke="#A84B25" stroke-width="6"/><rect x="17" y="4" width="14" height="30" fill="#A84B25"/></g></svg>Pré-moldados</span>
-    <nav class="menu" aria-label="Nesta página"><a href="#para-quem">Para quem</a><a href="#o-que-vem">O que vem</a><a href="#planos">Planos</a><a href="#interesse">Lista de interesse</a></nav>
+    <nav class="menu" aria-label="Nesta página"><a href="#demonstracao">Demonstração</a><a href="#calculadora">Calculadora</a><a href="#antes-depois">Antes × depois</a><a href="#interesse">Lista de interesse</a></nav>
   </div>
 </header>
 <main id="conteudo">
 
+<!-- 1 · Abertura com a demonstração clicável -->
 <section class="abertura" aria-labelledby="titulo">
   <div class="container">
-    <span class="selo">Em breve</span>
-    <h1 id="titulo">A montagem da estrutura pré-moldada sob controle, no canteiro.</h1>
-    <p class="frase">Para quem monta estruturas pré-moldadas: equipe, equipamentos, compras, peças recebidas e diário de obra. Estamos montando o sistema com montadoras do setor. Entre na lista para conhecer primeiro.</p>
-    <div class="acoes">
-      <a class="btn btn-claro" href="#interesse">Entrar na lista de interesse</a>
-      <a class="btn btn-contorno" href="#o-que-vem">Ver o que vem</a>
+    <div>
+      <span class="selo">Para montadoras de pré-moldados</span>
+      <h1 id="titulo">Controle cada pilar, cada guindaste e cada dia de montagem em tempo real — sem planilha e sem foto perdida no WhatsApp.</h1>
+      <p class="frase">Peça recebida, peça montada, guindaste operando ou parado e o diário do dia, tudo no celular do encarregado e na tela do escritório. Quando algo trava a montagem, o sistema avisa na hora.</p>
+      <div class="acoes">
+        <a class="btn btn-claro btn-gigante" id="ctaTestar" href="/demonstracao-premoldados/">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          Testar agora, sem cadastro
+        </a>
+        <a class="btn btn-contorno" href="#calculadora">Quanto custa 1 dia parado?</a>
+      </div>
+      <p class="nota-btn">Dados fictícios. Na demonstração, toque em “Pré-moldados” e escolha um perfil. Não pede nome, e-mail nem senha.</p>
+    </div>
+
+    <div id="demonstracao">
+      <div class="celular">
+        <div class="tela" role="region" aria-label="Demonstração clicável com dados fictícios">
+          <div class="tela-topo">
+            <small>Montagem · Galpão Exemplo <span class="ficticio">fictício</span></small>
+            <strong>Dia 12 de 20 · hoje, 10:42</strong>
+          </div>
+          <div class="abas" role="tablist" aria-label="Telas da demonstração">
+            <button role="tab" id="aba-painel" aria-controls="tela-painel" aria-selected="true">Painel</button>
+            <button role="tab" id="aba-pecas" aria-controls="tela-pecas" aria-selected="false" tabindex="-1">Peças</button>
+            <button role="tab" id="aba-guindaste" aria-controls="tela-guindaste" aria-selected="false" tabindex="-1">Guindaste</button>
+            <button role="tab" id="aba-diario" aria-controls="tela-diario" aria-selected="false" tabindex="-1">Diário</button>
+          </div>
+
+          <div class="painel-aba" role="tabpanel" id="tela-painel" aria-labelledby="aba-painel" tabindex="0">
+            <div class="kpis">
+              <div class="kpi"><b>18 de 32</b><span>pilares montados</span><div class="barra"><i style="width:56%"></i></div></div>
+              <div class="kpi parado"><b>Parado</b><span>guindaste 90 t desde 07:30</span></div>
+              <div class="kpi"><b>6</b><span>peças no canteiro esperando montagem</span></div>
+              <div class="kpi"><b>8 pessoas</b><span>equipe de montagem hoje</span></div>
+            </div>
+            <p class="titulo-lista">Alertas de hoje · toque para abrir</p>
+            <ul class="alertas">
+              <li class="alerta-item"><button aria-expanded="false"><span class="quando">07:30 · Guindaste</span>Guindaste parado: faltam as terças da viagem 09<span class="det" hidden>A carreta da viagem 09 não saiu da fábrica. Guindaste e 8 pessoas esperando. Custo do dia parado já aparece na aba Guindaste.</span></button></li>
+              <li class="alerta-item atencao"><button aria-expanded="false"><span class="quando">08:15 · Peças recebidas</span>Peça T-03 chegou com trinca na aba<span class="det" hidden>Encarregado fotografou, separou a peça e o pedido de reposição foi aberto para a fábrica.</span></button></li>
+              <li class="alerta-item info"><button aria-expanded="false"><span class="quando">09:50 · Logística</span>Viagem 10 prevista para amanhã, 07:00<span class="det" hidden>Lembrete: portão 2 precisa estar liberado. Sem isso, a descarga é remarcada e o guindaste fica parado de novo.</span></button></li>
+            </ul>
+          </div>
+
+          <div class="painel-aba" role="tabpanel" id="tela-pecas" aria-labelledby="aba-pecas" tabindex="0" hidden>
+            <div class="filtros" role="group" aria-label="Filtrar peças">
+              <button data-filtro="todas" aria-pressed="true">Todas (32)</button>
+              <button data-filtro="montada" aria-pressed="false">Montadas</button>
+              <button data-filtro="recebida" aria-pressed="false">No canteiro</button>
+              <button data-filtro="fabrica" aria-pressed="false">Na fábrica</button>
+            </div>
+            <ul class="legenda" aria-hidden="true"><li><i class="st-montada"></i>Montada</li><li><i class="st-recebida"></i>No canteiro</li><li><i class="st-fabrica"></i>Na fábrica</li><li><i class="st-avaria"></i>Avaria</li></ul>
+            <ul class="pecas" id="gradePecas" aria-label="Pilares da montagem"></ul>
+            <div class="ficha" id="fichaPeca" aria-live="polite">Toque num pilar para ver a ficha da peça.</div>
+          </div>
+
+          <div class="painel-aba" role="tabpanel" id="tela-guindaste" aria-labelledby="aba-guindaste" tabindex="0" hidden>
+            <p class="titulo-lista">Guindaste 90 t · últimos 7 dias</p>
+            <ul class="dias">
+              <li><span>Qua 09</span><span class="faixa op">Operando · 8 h</span></li>
+              <li><span>Qui 10</span><span class="faixa op">Operando · 9 h</span></li>
+              <li><span>Sex 11</span><span class="faixa par">Parado · chuva forte</span></li>
+              <li><span>Seg 14</span><span class="faixa op">Operando · 8 h</span></li>
+              <li><span>Ter 15</span><span class="faixa op">Operando · 7 h</span></li>
+              <li><span>Qua 16</span><span class="faixa par">Parado · sem terças (viagem 09)</span></li>
+            </ul>
+            <div class="custo-box">2 dias parados nesta semana. Diária do guindaste + equipe esperando: veja quanto isso custa na sua montagem na calculadora abaixo.</div>
+          </div>
+
+          <div class="painel-aba" role="tabpanel" id="tela-diario" aria-labelledby="aba-diario" tabindex="0" hidden>
+            <div class="diario">
+              <dl><dt>Clima</dt><dd>Sol, vento 15 km/h</dd><dt>Equipe</dt><dd>8 pessoas · 9 h</dd><dt>Equipamento</dt><dd>Guindaste 90 t parado</dd><dt>Montado</dt><dd>P-17 e P-18</dd></dl>
+              <div class="fotos" aria-label="5 fotos anexadas"><span>foto 1</span><span>foto 2</span><span>foto 3</span><span>+2</span></div>
+              <div class="audio"><b>Áudio 0:42</b><span>Transcrito: “Guindaste parado esperando as terças da viagem 09. Equipe adiantou o grauteamento dos cálices.”</span></div>
+            </div>
+            <p class="titulo-lista" style="margin-top:12px">Feito pelo celular do encarregado. Fica registrado na montagem, não no grupo.</p>
+          </div>
+
+          <div class="tela-rodape">Isto é uma amostra. <a href="/demonstracao-premoldados/">Abrir a demonstração completa</a></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="bloco" id="para-quem" aria-labelledby="t-quem">
+<!-- 2 · Calculadora de prejuízo -->
+<section class="bloco alt" id="calculadora" aria-labelledby="t-calc">
   <div class="container">
-    <div class="cabeca"><span class="olho">Para quem é</span><h2 id="t-quem">Para quem monta estruturas pré-moldadas em campo.</h2></div>
-    <ul class="grade"><li class="cartao"><h3>Direção da montadora</h3><p>Cada montagem em andamento, a equipe e os equipamentos alocados e o que já foi montado, numa tela só.</p></li><li class="cartao"><h3>Encarregado de montagem</h3><p>Equipe do dia, guindaste e equipamentos, peças que chegaram e o diário preenchido pelo celular.</p></li><li class="cartao"><h3>Compras e administrativo</h3><p>Pedidos de material e serviços da montagem, com o que foi pedido, aprovado e recebido.</p></li></ul>
+    <div class="cabeca">
+      <span class="olho">Calculadora de prejuízo</span>
+      <h2 id="t-calc">Quanto custa um dia de guindaste parado na sua montagem?</h2>
+      <p>Coloque os seus números. A conta é feita aqui na tela: nada é enviado nem guardado.</p>
+    </div>
+    <div class="calc">
+      <form class="calc-form" id="formCalc" autocomplete="off" novalidate onsubmit="return false">
+        <p class="exemplo">Os campos já vêm com valores de exemplo. Troque pelos seus.</p>
+        <div class="campo">
+          <label for="cDiaria">Diária do guindaste <span class="dica">Locado ou próprio, com operador</span></label>
+          <div class="prefixo"><span aria-hidden="true">R$</span><input id="cDiaria" type="number" inputmode="decimal" min="0" step="any" value="6800"></div>
+        </div>
+        <div class="campo">
+          <label for="cPessoas">Pessoas da equipe que ficam esperando</label>
+          <input id="cPessoas" type="number" inputmode="numeric" min="0" step="1" value="8">
+        </div>
+        <div class="campo">
+          <label for="cCustoPessoa">Custo de cada pessoa por dia <span class="dica">Salário, encargos, alimentação e transporte</span></label>
+          <div class="prefixo"><span aria-hidden="true">R$</span><input id="cCustoPessoa" type="number" inputmode="decimal" min="0" step="any" value="380"></div>
+        </div>
+        <div class="campo">
+          <label for="cDias">Dias parados por mês <span class="dica">Peça que não chegou, peça com avaria, portão fechado, equipe sem documento…</span></label>
+          <input id="cDias" type="number" inputmode="numeric" min="0" step="1" value="3">
+        </div>
+      </form>
+
+      <div class="resultado" aria-live="polite">
+        <div class="grande"><span>Cada dia parado custa</span><b id="rDia">R$ 0</b></div>
+        <div class="linha"><span>Guindaste</span><b id="rGuindaste">R$ 0</b></div>
+        <div class="linha"><span>Equipe esperando</span><b id="rEquipe">R$ 0</b></div>
+        <div class="linha"><span>No mês (<span id="rDiasTxt">0 dias</span>)</span><b id="rMes">R$ 0</b></div>
+        <div class="linha"><span>Em 12 meses</span><b id="rAno">R$ 0</b></div>
+        <div class="veredito">O sistema se paga se evitar 1 dia de atraso.<small id="rVeredito">Um único dia parado custa R$ 0 na sua conta.</small></div>
+        <p class="privado">Conta feita no seu aparelho. Esta página não salva, não envia e não registra os valores digitados.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="bloco alt" id="o-que-vem" aria-labelledby="t-vem">
+<!-- 3 · Antes × depois -->
+<section class="bloco" id="antes-depois" aria-labelledby="t-ad">
   <div class="container">
-    <div class="cabeca"><span class="olho">O que vem na primeira versão</span><h2 id="t-vem">Da chegada da peça à estrutura montada.</h2></div>
-    <ul class="grade"><li class="cartao"><h3>Equipe de montagem</h3><p>Quem está em cada montagem, presença do dia e documentos da equipe em dia.</p></li><li class="cartao"><h3>Equipamentos</h3><p>Guindastes, caminhões e ferramentas: onde estão, quem usa e quando volta.</p></li><li class="cartao"><h3>Compras</h3><p>Pedido, aprovação e recebimento do material e dos serviços da montagem.</p></li><li class="cartao"><h3>Peças recebidas</h3><p>Conferência de cada peça que chega no canteiro, com foto e anotação de avaria.</p></li><li class="cartao"><h3>Peças montadas</h3><p>O que já foi montado e o que falta, peça por peça, sempre atualizado.</p></li><li class="cartao"><h3>Diário de obra</h3><p>Clima, equipe, equipamentos, ocorrências e fotos do dia, feito pelo celular.</p></li></ul>
+    <div class="cabeca">
+      <span class="olho">Antes × depois</span>
+      <h2 id="t-ad">Do grupo da obra para um painel que avisa.</h2>
+      <p>Ilustração genérica. Nomes, conversas e números são fictícios.</p>
+    </div>
+    <div class="comparar">
+      <div class="lado antes">
+        <span class="rotulo">Antes</span>
+        <h3>A bagunça de toda montagem</h3>
+        <p class="sub">Grupo de mensagens, áudio, foto perdida e planilha que ninguém atualizou.</p>
+        <div class="chat" aria-label="Exemplo de conversa em grupo de mensagens">
+          <div class="chat-topo">Grupo da obra <span>27 participantes</span></div>
+          <div class="msg"><i>Encarregado · 07:31</i>▶ <span class="onda" style="display:inline-block;width:80px;vertical-align:middle"></span> 1:47</div>
+          <div class="msg"><i>Escritório · 07:58</i>alguém sabe se a viagem 09 saiu??</div>
+          <div class="msg"><i>Encarregado · 08:16</i><span class="falha">📷 Foto não disponível</span></div>
+          <div class="msg"><i>Fábrica · 09:40</i>qual peça trincou? manda o código</div>
+          <div class="msg eu"><i>Diretoria · 11:02</i>o guindaste tá parado desde que horas?</div>
+          <div class="msg"><i>Encarregado · 11:30</i>▶ <span class="onda" style="display:inline-block;width:60px;vertical-align:middle"></span> 2:13</div>
+        </div>
+        <div class="planilha" aria-label="Exemplo de planilha desatualizada">
+          <div class="planilha-topo">montagem_FINAL_v3_ok.xlsx <span>atualizada há 9 dias</span></div>
+          <table><thead><tr><th>Peça</th><th>Situação</th><th>Data</th></tr></thead>
+            <tbody><tr><td>P-14</td><td>montada?</td><td>02/12</td></tr><tr><td>P-15</td><td class="riscado">na fábrica</td><td>—</td></tr><tr><td>T-03</td><td>???</td><td>—</td></tr></tbody></table>
+        </div>
+        <ul class="dores">
+          <li>Ninguém sabe ao certo o que já foi montado</li>
+          <li>O custo do guindaste parado só aparece na fatura</li>
+          <li>Foto da avaria some no meio de 200 mensagens</li>
+        </ul>
+      </div>
+
+      <div class="lado depois">
+        <span class="rotulo">Depois</span>
+        <h3>O painel da montagem</h3>
+        <p class="sub" style="color:var(--cinza)">Cada informação no lugar dela, e o alerta chega antes do prejuízo.</p>
+        <div class="mini-painel">
+          <div class="tela-topo"><small>Montagem · Galpão Exemplo <span class="ficticio">fictício</span></small><strong>Hoje, 10:42</strong></div>
+          <div class="corpo">
+            <div class="kpis">
+              <div class="kpi"><b>18 de 32</b><span>pilares montados</span><div class="barra"><i style="width:56%"></i></div></div>
+              <div class="kpi parado"><b>3 h 12 min</b><span>guindaste parado hoje</span></div>
+            </div>
+            <ul class="alertas">
+              <li class="alerta-item"><button type="button" tabindex="-1" aria-hidden="true"><span class="quando">07:30 · agora</span>Guindaste parado: faltam as terças da viagem 09</button></li>
+              <li class="alerta-item atencao"><button type="button" tabindex="-1" aria-hidden="true"><span class="quando">08:15 · com 3 fotos</span>T-03 com trinca na aba · reposição pedida</button></li>
+              <li class="alerta-item info"><button type="button" tabindex="-1" aria-hidden="true"><span class="quando">amanhã 07:00</span>Viagem 10 · liberar portão 2</button></li>
+            </ul>
+          </div>
+        </div>
+        <ul class="dores ganhos">
+          <li>Peça por peça: na fábrica, no canteiro, montada</li>
+          <li>Dia de guindaste parado registrado, com motivo e custo</li>
+          <li>Foto e áudio presos à peça e ao dia, não ao grupo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa-cta" aria-labelledby="t-cta">
+  <div class="container">
+    <h2 id="t-cta">Veja com os próprios olhos. Leva 2 minutos.</h2>
+    <div class="acoes">
+      <a class="btn btn-claro btn-gigante" href="/demonstracao-premoldados/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        Testar agora, sem cadastro
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · O que o sistema controla -->
+<section class="bloco alt" id="o-que-controla" aria-labelledby="t-vem">
+  <div class="container">
+    <div class="cabeca"><span class="olho">O que o sistema controla</span><h2 id="t-vem">Da chegada da peça à estrutura montada.</h2></div>
+    <ul class="grade"><li class="cartao"><h3>Peças recebidas</h3><p>Conferência de cada peça que chega no canteiro, com foto e anotação de avaria.</p></li><li class="cartao"><h3>Peças montadas</h3><p>O que já foi montado e o que falta, pilar por pilar, sempre atualizado.</p></li><li class="cartao"><h3>Guindastes e equipamentos</h3><p>Dia operando ou parado, com motivo. Onde está, quem usa e quando volta.</p></li><li class="cartao"><h3>Equipe de montagem</h3><p>Quem está em cada montagem, presença do dia e documentos da equipe em dia.</p></li><li class="cartao"><h3>Compras</h3><p>Pedido, aprovação e recebimento do material e dos serviços da montagem.</p></li><li class="cartao"><h3>Diário de obra</h3><p>Clima, equipe, equipamentos, ocorrências, fotos e áudio do dia, feito pelo celular.</p></li></ul>
   </div>
 </section>
 
@@ -158,12 +476,13 @@ section.bloco.alt{background:var(--branco)}
   </div>
 </section>
 
+<!-- 5 · Lista de interesse pelo WhatsApp -->
 <section class="bloco alt" id="interesse" aria-labelledby="t-interesse">
   <div class="container contato-grade">
     <div>
       <span class="olho">Lista de interesse</span>
-      <h2 id="t-interesse" style="font-size:clamp(1.6rem,3.4vw,2.3rem);margin-bottom:10px">Quer conhecer antes do lançamento?</h2>
-      <p style="color:var(--cinza)">Deixe o contato da sua empresa. Avisamos quando a primeira versão estiver pronta para mostrar.</p>
+      <h2 id="t-interesse" style="font-size:clamp(1.5rem,3.4vw,2.3rem);margin-bottom:10px">Quer usar na sua próxima montagem?</h2>
+      <p style="color:var(--cinza)">Deixe o contato da sua empresa. Quem está na lista recebe a proposta primeiro e pode entrar no piloto.</p>
       <ul class="canais">
         <li><a class="js-wa" href="#interesse" data-msg="Olá! Vim pela página Prumo e Rumo · Pré-moldados e quero entrar na lista de interesse.">WhatsApp (47) 99249-3055</a></li>
         <li><a href="mailto:contato@excellentsolucoes.com.br?subject=Prumo%20e%20Rumo%20%C2%B7%20Pr%C3%A9-moldados">contato@excellentsolucoes.com.br</a></li>
@@ -174,7 +493,7 @@ section.bloco.alt{background:var(--branco)}
       <div class="campo"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" data-rotulo="Empresa" autocomplete="organization" required></div>
       <div class="campo"><label for="cidade">Cidade e estado</label><input id="cidade" name="cidade" type="text" data-rotulo="Cidade e estado" autocomplete="address-level2" required></div>
       <div class="campo"><label for="volume">Montagens em andamento (aproximado)</label><select id="volume" name="volume" data-rotulo="Montagens em andamento (aproximado)" required><option value="">Escolha</option><option>1 ou 2</option><option>De 3 a 5</option><option>Mais de 5</option><option>Não sei informar</option></select></div>
-      <button class="btn btn-cor" type="submit">Entrar na lista pelo WhatsApp</button>
+      <button class="btn btn-cor btn-largo" type="submit">Entrar na lista pelo WhatsApp</button>
       <p class="aviso">Esta página não guarda os seus dados. A mensagem vai pelo WhatsApp ou pelo e-mail que você escolher.</p>
       <p class="estado" id="estadoForm" role="status" aria-live="polite" hidden></p>
     </form>
@@ -188,8 +507,138 @@ section.bloco.alt{background:var(--branco)}
     <a href="/">www.excellentsolucoes.com.br</a>
   </div>
 </footer>
+
+<div class="barra-fixa" id="barraFixa" aria-hidden="true">
+  <a class="btn btn-cor" href="/demonstracao-premoldados/" tabindex="-1">Testar agora, sem cadastro</a>
+</div>
+
 <script>
 (function () {
+  /* ---------- abas da demonstração ---------- */
+  var abas = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function ativar(aba, foco) {
+    abas.forEach(function (a) {
+      var sel = a === aba;
+      a.setAttribute('aria-selected', sel ? 'true' : 'false');
+      a.tabIndex = sel ? 0 : -1;
+      document.getElementById(a.getAttribute('aria-controls')).hidden = !sel;
+    });
+    if (foco) aba.focus();
+  }
+  abas.forEach(function (a, i) {
+    a.addEventListener('click', function () { ativar(a); });
+    a.addEventListener('keydown', function (e) {
+      var n = null;
+      if (e.key === 'ArrowRight') n = abas[(i + 1) % abas.length];
+      if (e.key === 'ArrowLeft') n = abas[(i - 1 + abas.length) % abas.length];
+      if (e.key === 'Home') n = abas[0];
+      if (e.key === 'End') n = abas[abas.length - 1];
+      if (n) { e.preventDefault(); ativar(n, true); }
+    });
+  });
+
+  /* ---------- alertas que abrem ---------- */
+  document.querySelectorAll('#tela-painel .alerta-item button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var det = b.querySelector('.det');
+      var abrir = det.hidden;
+      det.hidden = !abrir;
+      b.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- grade de pilares (dados fictícios) ---------- */
+  var NOMES = { montada: 'Montada', recebida: 'No canteiro, esperando montagem', fabrica: 'Na fábrica', avaria: 'Recebida com avaria' };
+  var pecas = [];
+  for (var i = 1; i <= 32; i++) {
+    var st = i <= 18 ? 'montada' : i <= 24 ? 'recebida' : 'fabrica';
+    var eixo = String.fromCharCode(65 + Math.floor((i - 1) / 4)) + '-' + (((i - 1) % 4) + 1);
+    var viagem = 'Viagem ' + String(Math.ceil(i / 4)).padStart(2, '0');
+    pecas.push({ cod: 'P-' + String(i).padStart(2, '0'), st: st, eixo: eixo, peso: i <= 16 ? 4200 : 4350, viagem: viagem });
+  }
+  pecas[20].st = 'avaria';
+  var grade = document.getElementById('gradePecas');
+  var ficha = document.getElementById('fichaPeca');
+  var botoesPeca = [];
+  pecas.forEach(function (p) {
+    var li = document.createElement('li');
+    var b = document.createElement('button');
+    b.className = 'st-' + p.st;
+    b.textContent = p.cod.replace('P-', '');
+    b.setAttribute('aria-label', 'Pilar ' + p.cod + ', ' + NOMES[p.st]);
+    b.setAttribute('aria-pressed', 'false');
+    b.dataset.st = p.st;
+    b.addEventListener('click', function () {
+      botoesPeca.forEach(function (o) { o.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      var extra = p.st === 'montada' ? 'Montada no dia ' + (Math.floor(parseInt(p.cod.slice(2), 10) / 2) + 1) + ' · conferida com foto.'
+        : p.st === 'recebida' ? 'Chegou na ' + p.viagem.toLowerCase() + ' · conferida, sem avaria.'
+        : p.st === 'avaria' ? 'Trinca na base · 3 fotos · reposição pedida à fábrica.'
+        : 'Prevista para a ' + p.viagem.toLowerCase() + '.';
+      ficha.innerHTML = '';
+      var t = document.createElement('b');
+      t.textContent = p.cod + ' · Pilar · eixo ' + p.eixo + ' · ' + p.peso.toLocaleString('pt-BR') + ' kg';
+      ficha.appendChild(t);
+      ficha.appendChild(document.createTextNode(NOMES[p.st] + '. ' + extra));
+    });
+    botoesPeca.push(b);
+    li.appendChild(b);
+    grade.appendChild(li);
+  });
+  var filtros = document.querySelectorAll('[data-filtro]');
+  filtros.forEach(function (f) {
+    f.addEventListener('click', function () {
+      filtros.forEach(function (o) { o.setAttribute('aria-pressed', o === f ? 'true' : 'false'); });
+      var alvo = f.dataset.filtro;
+      botoesPeca.forEach(function (b) {
+        var st = b.dataset.st === 'avaria' ? 'recebida' : b.dataset.st;
+        b.classList.toggle('apagada', alvo !== 'todas' && st !== alvo);
+      });
+    });
+  });
+
+  /* ---------- calculadora (nada é guardado nem enviado) ---------- */
+  var moeda = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  function num(id) {
+    var v = parseFloat(String(document.getElementById(id).value).replace(',', '.'));
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function calcular() {
+    var guind = num('cDiaria');
+    var equipe = num('cPessoas') * num('cCustoPessoa');
+    var dia = guind + equipe;
+    var dias = num('cDias');
+    var mes = dia * dias;
+    document.getElementById('rDia').textContent = moeda.format(dia);
+    document.getElementById('rGuindaste').textContent = moeda.format(guind);
+    document.getElementById('rEquipe').textContent = moeda.format(equipe);
+    document.getElementById('rDiasTxt').textContent = dias + (dias === 1 ? ' dia' : ' dias');
+    document.getElementById('rMes').textContent = moeda.format(mes);
+    document.getElementById('rAno').textContent = moeda.format(mes * 12);
+    document.getElementById('rVeredito').textContent = 'Um único dia parado custa ' + moeda.format(dia) + ' na sua conta.';
+  }
+  ['cDiaria', 'cPessoas', 'cCustoPessoa', 'cDias'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', calcular);
+  });
+  calcular();
+
+  /* ---------- barra fixa no celular depois da abertura ---------- */
+  var barra = document.getElementById('barraFixa');
+  var cta = document.getElementById('ctaTestar');
+  var interesse = document.getElementById('interesse');
+  if ('IntersectionObserver' in window) {
+    var ctaVisivel = true, interesseVisivel = false;
+    function atualizar() {
+      var mostrar = !ctaVisivel && !interesseVisivel;
+      barra.classList.toggle('visivel', mostrar);
+      barra.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
+      barra.querySelector('a').tabIndex = mostrar ? 0 : -1;
+    }
+    new IntersectionObserver(function (e) { ctaVisivel = e[0].isIntersecting; atualizar(); }).observe(cta);
+    new IntersectionObserver(function (e) { interesseVisivel = e[0].isIntersecting; atualizar(); }).observe(interesse);
+  }
+
+  /* ---------- lista de interesse pelo WhatsApp ---------- */
   var WHATSAPP = '5547992493055';
   var EMAIL = 'contato@excellentsolucoes.com.br';
   var PRODUTO = 'Prumo e Rumo · Pré-moldados';

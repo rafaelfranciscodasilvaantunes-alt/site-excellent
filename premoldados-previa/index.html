@@ -92,6 +92,8 @@ svg{display:block}
 .selos .ic svg{width:22px;height:22px}
 .selos b{display:block;font-size:.92rem;line-height:1.25;margin-bottom:2px}
 .selos span{font-size:.78rem;color:var(--cinza);line-height:1.4;display:block}
+.interno{margin-top:14px;padding:12px 16px;border-left:4px solid var(--cor);background:var(--branco);border-radius:10px;font-size:.86rem;color:var(--texto);line-height:1.5}
+.interno b{color:var(--cor)}
 
 /* ---------- blocos ---------- */
 section.bloco{padding:64px 0}
@@ -354,9 +356,9 @@ section.bloco.alt{background:var(--branco)}
   <div class="container">
     <div class="heroi-grade">
       <div>
-        <span class="chapeu"><i aria-hidden="true"></i>Para montadoras de pré-moldados</span>
+        <span class="chapeu"><i aria-hidden="true"></i>Para pré-moldadoras e montadoras · uso interno</span>
         <h1 id="titulo">Cada dia de guindaste parado é <em>dinheiro que não volta</em>. Veja o atraso antes que ele aconteça.</h1>
-        <p class="frase"><strong>Controle cada pilar, cada guindaste e cada dia de montagem em tempo real</strong>, sem planilha e sem foto perdida no WhatsApp. A torre de controle mostra onde a montagem vai travar, quanto isso custa por dia e quem precisa agir.</p>
+        <p class="frase"><strong>Controle cada pilar, cada guindaste e cada dia de montagem em tempo real</strong>, sem planilha e sem foto perdida no WhatsApp. A torre de controle mostra onde a montagem vai travar, quanto isso custa por dia, o que sobra de margem e quem da sua equipe precisa agir.</p>
         <div class="acoes">
           <a class="btn btn-cor btn-gigante" id="ctaTestar" href="/demonstracao-premoldados/">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
@@ -364,7 +366,7 @@ section.bloco.alt{background:var(--branco)}
           </a>
           <a class="btn btn-contorno" href="#simulador">Quanto custa 1 dia parado?</a>
         </div>
-        <p class="nota-btn">Demonstração com dados fictícios. Ao abrir, toque em “Pré-moldados” e escolha um perfil. Não pede nome, e-mail nem senha.</p>
+        <p class="nota-btn">Demonstração com dados fictícios. Ao abrir, toque em “Pré-moldados” e escolha diretoria, gestão ou encarregado. Não pede nome, e-mail nem senha.</p>
       </div>
 
       <aside class="placar" aria-labelledby="placarTitulo">
@@ -384,8 +386,9 @@ section.bloco.alt{background:var(--branco)}
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Proteção contratual</b><span>Frente não liberada e espera registradas com data, hora e foto: prova para cobrar o atraso de quem causou.</span></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 20h18M6 20V8l6-4 6 4v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11.5V13l1 .8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><div><b>Controle de locação</b><span>Guindaste e munck operando ou parados, com motivo e custo por dia. Sem surpresa na fatura.</span></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="currentColor"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="currentColor"/><rect x="14" y="14" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><div><b>Rastreio peça a peça</b><span>Cada pilar, viga e terça: na fábrica, a caminho, na obra, montada ou com avaria.</span></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10h6M9 13.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Diário via WhatsApp</b><span>Foto e áudio do encarregado viram o diário do dia, e o resumo sai pronto para mandar no WhatsApp.</span></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10h6M9 13.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Diário via WhatsApp</b><span>Foto e áudio do encarregado viram o diário do dia, e o resumo sai pronto para mandar no grupo da sua equipe.</span></div></li>
     </ul>
+    <p class="interno"><b>Ferramenta 100% interna da sua empresa.</b> Quem usa: diretoria, supervisão e gerência de montagem, gestores de campo e montadores. Custos, margem e problemas da montagem ficam só com a sua equipe. O cliente não entra no sistema; quando for preciso, a sua empresa gera o documento em PDF e envia.</p>
   </div>
 </section>
 
@@ -417,7 +420,7 @@ section.bloco.alt{background:var(--branco)}
         <ul class="legenda" aria-hidden="true"><li><i class="c-concluida"></i>Concluída</li><li><i class="c-montando"></i>Montando</li><li><i class="c-fabrica"></i>Na fábrica</li><li><i class="c-bloqueada"></i>Bloqueada</li><li><i class="c-fora"></i>Fora do escopo</li><li><i style="background:var(--alerta)"></i>Desvio em dias</li></ul>
       </div>
     </div>
-    <p class="nota-btn" style="margin-top:14px">Amostra do painel. Para usar com perfis de diretoria, escritório e encarregado, <a href="/demonstracao-premoldados/" style="color:var(--cor);font-weight:800">abra a demonstração completa</a>.</p>
+    <p class="nota-btn" style="margin-top:14px">Amostra do painel. Para usar com perfis de diretoria, supervisão e campo, <a href="/demonstracao-premoldados/" style="color:var(--cor);font-weight:800">abra a demonstração completa</a>.</p>
   </div>
 </section>
 
@@ -513,7 +516,7 @@ section.bloco.alt{background:var(--branco)}
 
       <div class="lado depois surge">
         <span class="rotulo">Com o Prumo e Rumo</span>
-        <h3>Uma tela, a mesma verdade para todos</h3>
+        <h3>Uma tela, a mesma verdade da diretoria ao montador</h3>
         <p class="sub">Cada informação no lugar dela, e o alerta chega antes do prejuízo.</p>
         <div class="mini">
           <div class="mini-kpis">
@@ -558,7 +561,7 @@ section.bloco.alt{background:var(--branco)}
       <p style="color:var(--cinza)">Deixe o contato da sua empresa. Quem está na lista recebe a proposta primeiro e pode entrar no piloto.</p>
       <ul class="planos-lista">
         <li>Preço por montagem ativa</li>
-        <li>Escritório e equipe de campo no mesmo sistema</li>
+        <li>Diretoria, supervisão e campo no mesmo sistema, só para a sua equipe</li>
         <li>Piloto acompanhado com montadoras da lista</li>
       </ul>
       <ul class="canais">

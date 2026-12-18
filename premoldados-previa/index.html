@@ -223,11 +223,14 @@ section.bloco.alt{background:var(--branco)}
 .resultado .grande b{display:block;font-size:clamp(2.2rem,6vw,3rem);line-height:1.1;color:var(--alerta);font-variant-numeric:tabular-nums;margin:4px 0 12px}
 .resultado .linha{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linha);font-size:.92rem}
 .resultado .linha b{white-space:nowrap;font-variant-numeric:tabular-nums}
-.retorno{margin-top:16px;padding:16px;border-radius:14px;background:var(--ok-claro);color:var(--ok)}
-.retorno small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.retorno b{display:block;font-size:1.5rem;line-height:1.2;margin:4px 0;font-variant-numeric:tabular-nums}
-.retorno p{font-size:.84rem;color:var(--texto)}
-.veredito{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--cor);color:var(--branco);font-weight:800;font-size:1.04rem;line-height:1.35}
+.resultado .grande b#rAno{color:var(--ok)}
+.equivale{font-size:.9rem;margin-bottom:8px}
+.equivale strong{color:var(--ok)}
+#rPayback{color:var(--ok)}
+.blindar{margin-top:16px;width:100%;justify-content:center;text-align:center}
+.resultado{justify-content:center}
+.resultado .linha.retorno-linha{flex-wrap:wrap;row-gap:2px}
+.resultado .linha.retorno-linha b{white-space:normal}
 .privado{margin-top:12px;font-size:.76rem;color:var(--cinza)}
 
 /* ---------- comparativo ---------- */
@@ -438,42 +441,34 @@ section.bloco.alt{background:var(--branco)}
   <div class="container">
     <div class="cabeca surge">
       <span class="olho">Simulador</span>
-      <h2 id="t-sim">Quanto custa 1 dia de guindaste parado na sua montagem?</h2>
+      <h2 id="t-sim">Quanto custa 1 dia de guindaste parado?</h2>
       <p>Arraste os controles. A conta é feita aqui na tela: nada é enviado nem guardado.</p>
     </div>
     <div class="sim surge">
       <form class="sim-form" id="formSim" autocomplete="off" onsubmit="return false">
         <p class="exemplo">Começa com valores de exemplo. Ajuste para a sua realidade.</p>
         <div class="deslize">
-          <label for="sDiaria">Diária do guindaste <output for="sDiaria" id="oDiaria">R$ 6.800</output></label>
-          <span class="dica">Locado ou próprio, com operador</span>
-          <input id="sDiaria" type="range" min="1000" max="25000" step="100" value="6800">
-          <div class="faixa-lim" aria-hidden="true"><span>R$ 1 mil</span><span>R$ 25 mil</span></div>
+          <label for="sDiaria">Custo diário (guindaste + equipe de montagem) <output for="sDiaria" id="oDiaria">R$ 4.500 / dia</output></label>
+          <input id="sDiaria" type="range" min="2500" max="15000" step="500" value="4500">
+          <div class="faixa-lim" aria-hidden="true"><span>R$ 2.500</span><span>R$ 8.500</span><span>R$ 15.000</span></div>
         </div>
         <div class="deslize">
-          <label for="sEquipe">Custo da equipe esperando, por dia <output for="sEquipe" id="oEquipe">R$ 3.040</output></label>
-          <span class="dica">Ex.: 8 pessoas × R$ 380 (salário, encargos, alimentação e transporte)</span>
-          <input id="sEquipe" type="range" min="0" max="15000" step="20" value="3040">
-          <div class="faixa-lim" aria-hidden="true"><span>R$ 0</span><span>R$ 15 mil</span></div>
+          <label for="sObras">Obras simultâneas na sua operação <output for="sObras" id="oObras">3 obras</output></label>
+          <input id="sObras" type="range" min="1" max="15" step="1" value="3">
+          <div class="faixa-lim" aria-hidden="true"><span>1 obra</span><span>8 obras</span><span>15 obras</span></div>
         </div>
         <div class="deslize">
-          <label for="sDias">Dias parados por mês <output for="sDias" id="oDias">3 dias</output></label>
-          <span class="dica">Peça que não chegou, avaria, frente não liberada, portão fechado…</span>
-          <input id="sDias" type="range" min="0" max="15" step="1" value="3">
-          <div class="faixa-lim" aria-hidden="true"><span>0</span><span>15 dias</span></div>
+          <label for="sDias">Dias de ociosidade / atraso evitados por obra (ao ano) <output for="sDias" id="oDias">3 dias / obra</output></label>
+          <input id="sDias" type="range" min="1" max="10" step="1" value="3">
+          <div class="faixa-lim" aria-hidden="true"><span>1 dia (conservador)</span><span>5 dias</span><span>10 dias</span></div>
         </div>
       </form>
 
       <div class="resultado" aria-live="polite">
-        <div class="grande"><span>Cada dia parado custa</span><b id="rDia">R$ 0</b></div>
-        <div class="linha"><span>No mês (<span id="rDiasTxt">0 dias</span>)</span><b id="rMes">R$ 0</b></div>
-        <div class="linha"><span>Em 12 meses</span><b id="rAno">R$ 0</b></div>
-        <div class="retorno">
-          <small>Retorno</small>
-          <b id="rRetorno">R$ 0 por ano</b>
-          <p id="rRetornoTxt">é o que fica no caixa se o sistema evitar só 1 dia parado por mês.</p>
-        </div>
-        <div class="veredito">O sistema se paga se evitar 1 dia de atraso.</div>
+        <div class="grande"><span>Economia direta estimada / ano</span><b id="rAno">R$ 40.500</b></div>
+        <p class="equivale" id="rEquivale">Equivalente a <strong>9 diárias inteiras</strong> de guindaste e equipe salvas no ano.</p>
+        <div class="linha retorno-linha"><span>Retorno sobre o investimento</span><b id="rPayback">Se paga em 1,4 dias evitados</b></div>
+        <a class="btn btn-cor blindar" href="#interesse">Quero blindar minha margem agora</a>
         <p class="privado">Conta feita no seu aparelho. Esta página não salva, não envia e não registra os valores.</p>
       </div>
     </div>
@@ -863,29 +858,29 @@ section.bloco.alt{background:var(--branco)}
   });
 
   /* ---------- simulador (nada é guardado nem enviado) ---------- */
-  var sD = document.getElementById('sDiaria'), sE = document.getElementById('sEquipe'), sN = document.getElementById('sDias');
+  /* Mesma conta da referência aprovada: economia = custo diário × obras × dias evitados;
+     retorno = REF_INVESTIMENTO ÷ custo diário (mínimo 0,5). REF_INVESTIMENTO depende do preço (a confirmar). */
+  var REF_INVESTIMENTO = 6500;
+  var sD = document.getElementById('sDiaria'), sO = document.getElementById('sObras'), sN = document.getElementById('sDias');
   function pinta(r) { r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); }
   function simular() {
-    var diaria = +sD.value, equipe = +sE.value, dias = +sN.value;
-    var dia = diaria + equipe, mes = dia * dias;
-    [sD, sE, sN].forEach(pinta);
-    document.getElementById('oDiaria').textContent = moeda.format(diaria);
-    document.getElementById('oEquipe').textContent = moeda.format(equipe);
-    document.getElementById('oDias').textContent = dias + (dias === 1 ? ' dia' : ' dias');
-    sD.setAttribute('aria-valuetext', moeda.format(diaria));
-    sE.setAttribute('aria-valuetext', moeda.format(equipe));
-    sN.setAttribute('aria-valuetext', dias + (dias === 1 ? ' dia' : ' dias'));
-    document.getElementById('rDia').textContent = moeda.format(dia);
-    document.getElementById('rDiasTxt').textContent = dias + (dias === 1 ? ' dia' : ' dias');
-    document.getElementById('rMes').textContent = moeda.format(mes);
-    document.getElementById('rAno').textContent = moeda.format(mes * 12);
-    var evitar = Math.min(dias, 1);
-    document.getElementById('rRetorno').textContent = moeda.format(dia * 12 * evitar) + ' por ano';
-    document.getElementById('rRetornoTxt').textContent = evitar
-      ? 'é o que fica no caixa se o sistema evitar só 1 dos ' + dias + (dias === 1 ? ' dia parado' : ' dias parados') + ' por mês.'
-      : 'Sem dia parado no mês? Ótimo. Ainda assim, um único dia custaria ' + moeda.format(dia) + '.';
+    var diaria = +sD.value, obras = +sO.value, dias = +sN.value;
+    var diarias = obras * dias, economia = diaria * diarias;
+    var txtD = moeda.format(diaria) + ' / dia', txtO = obras + (obras === 1 ? ' obra' : ' obras'), txtN = dias + (dias === 1 ? ' dia' : ' dias') + ' / obra';
+    [sD, sO, sN].forEach(pinta);
+    document.getElementById('oDiaria').textContent = txtD; sD.setAttribute('aria-valuetext', txtD);
+    document.getElementById('oObras').textContent = txtO; sO.setAttribute('aria-valuetext', txtO);
+    document.getElementById('oDias').textContent = txtN; sN.setAttribute('aria-valuetext', txtN);
+    document.getElementById('rAno').textContent = moeda.format(economia);
+    var eq = document.getElementById('rEquivale');
+    eq.textContent = '';
+    eq.append('Equivalente a ');
+    var st = document.createElement('strong'); st.textContent = diarias + (diarias === 1 ? ' diária inteira' : ' diárias inteiras'); eq.append(st);
+    eq.append(' de guindaste e equipe salvas no ano.');
+    var payback = Math.max(0.5, REF_INVESTIMENTO / diaria).toFixed(1).replace('.', ',');
+    document.getElementById('rPayback').textContent = 'Se paga em ' + payback + ' dias evitados';
   }
-  [sD, sE, sN].forEach(function (r) { r.addEventListener('input', simular); });
+  [sD, sO, sN].forEach(function (r) { r.addEventListener('input', simular); });
   simular();
 
   /* ---------- animações de entrada ---------- */

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#A84B25">
-<title>Prumo e Rumo · Pré-moldados | Gestão da montagem de estruturas pré-moldadas</title>
-<meta name="description" content="Para quem monta estruturas pré-moldadas: equipe, equipamentos, compras, peças recebidas e diário de obra. Em breve. Entre na lista de interesse.">
+<title>Prumo e Rumo · Pré-moldados | Menos dia de guindaste parado, montagem no prazo</title>
+<meta name="description" content="Torre de controle da montagem de pré-moldados: cada pilar, cada guindaste e cada dia de montagem em tempo real, sem planilha e sem foto perdida no WhatsApp. Teste agora, sem cadastro, e simule quanto custa 1 dia de guindaste parado.">
 <link rel="canonical" href="https://www.excellentsolucoes.com.br/premoldados/">
-<meta property="og:title" content="Prumo e Rumo · Pré-moldados | Gestão da montagem de estruturas pré-moldadas">
-<meta property="og:description" content="Para quem monta estruturas pré-moldadas: equipe, equipamentos, compras, peças recebidas e diário de obra. Em breve. Entre na lista de interesse.">
+<meta property="og:title" content="Prumo e Rumo · Pré-moldados | Menos dia de guindaste parado, montagem no prazo">
+<meta property="og:description" content="Cada pilar, cada guindaste e cada dia de montagem em tempo real. Teste agora, sem cadastro, e simule quanto custa 1 dia de guindaste parado.">
 <meta property="og:url" content="https://www.excellentsolucoes.com.br/premoldados/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -19,89 +19,327 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;display=swap"></noscript>
 <style>
-:root{--cor:#A84B25;--cor-circ:#C76A43;--cor-clara:#F2D9CC;--fundo:#F5F3EF;--broto:#D0CAC1;--texto:#33312E;--cinza:#5F5C57;--linha:#E2DDD4;--branco:#fff;--container:1120px;--header-h:72px}
+:root{--cor:#A84B25;--cor-escura:#7F3519;--cor-circ:#C76A43;--cor-clara:#F2D9CC;--cor-suave:#FBF1EC;--fundo:#F5F3EF;--broto:#D0CAC1;--texto:#33312E;--cinza:#5F5C57;--linha:#E2DDD4;--branco:#fff;--ok:#2F6B45;--ok-claro:#DCEBDF;--atencao:#8A5A00;--atencao-claro:#F7E7C2;--alerta:#A3261B;--alerta-claro:#F6D6D2;--transito:#1F5F8B;--transito-claro:#D8E7F2;--container:1180px;--header-h:68px;--sombra:0 10px 30px rgba(51,49,46,.10)}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px)}
-body{font-family:Montserrat,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:Montserrat,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.55;-webkit-font-smoothing:antialiased}
+body.travado{overflow:hidden}
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
 h1,h2,h3{line-height:1.15;letter-spacing:-.02em;color:var(--texto)}
 p{max-width:68ch}
 svg{display:block}
-.container{width:min(100% - 40px,var(--container));margin-inline:auto}
+.container{width:min(100% - 32px,var(--container));margin-inline:auto}
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 .skip-link{position:fixed;left:16px;top:-80px;z-index:999;background:var(--branco);color:var(--cor);padding:12px 18px;font-weight:800;border:2px solid var(--cor)}
 .skip-link:focus{top:12px}
 :focus-visible{outline:3px solid var(--cor);outline-offset:3px}
+.topo :focus-visible{outline-color:var(--branco)}
+
+/* ---------- topo ---------- */
 .topo{position:sticky;top:0;z-index:50;height:var(--header-h);background:var(--cor);color:var(--branco)}
-.topo .container{height:100%;display:flex;align-items:center;gap:16px}
+.topo .container{height:100%;display:flex;align-items:center;gap:14px}
 .marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--branco);font-weight:800;font-size:1.05rem;white-space:nowrap}
 .marca svg{width:36px;height:36px}
 .etiqueta{display:inline-flex;align-items:center;gap:6px;padding:4px 12px 4px 6px;border-radius:999px;background:var(--branco);color:var(--cor);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .etiqueta svg{width:22px;height:22px}
-.menu{display:flex;gap:22px;margin-left:auto}
-.menu a{color:var(--branco);text-decoration:none;font-weight:600;font-size:.9rem;padding:10px 0}
+.menu{display:flex;gap:22px;margin-left:auto;align-items:center}
+.menu a{color:var(--branco);text-decoration:none;font-weight:600;font-size:.88rem;padding:10px 0}
 .menu a:hover{text-decoration:underline;text-underline-offset:6px}
-.abertura{background:var(--cor);color:var(--branco);padding:56px 0 72px}
-.abertura h1{color:var(--branco);font-size:clamp(2rem,5vw,3.4rem);font-weight:800;max-width:18ch;margin-bottom:18px}
-.abertura .frase{font-size:clamp(1.02rem,1.6vw,1.2rem);max-width:56ch;margin-bottom:30px}
-.selo{display:inline-block;margin-bottom:18px;padding:5px 12px;border:1.5px solid var(--branco);border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.menu .menu-cta{padding:9px 16px;border-radius:999px;background:var(--branco);color:var(--cor);font-weight:800}
+.menu .menu-cta:hover{text-decoration:none;filter:brightness(.97)}
+
+/* ---------- botões ---------- */
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
-.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;border:2px solid transparent;font-weight:800;font-size:.95rem;text-decoration:none;cursor:pointer}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;border:2px solid transparent;font-weight:800;font-size:.95rem;text-decoration:none;cursor:pointer;text-align:center;transition:transform .15s,filter .15s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn-cor{background:var(--cor);color:var(--branco)}
+.btn-contorno{border-color:var(--cor);color:var(--cor);background:var(--branco)}
 .btn-claro{background:var(--branco);color:var(--cor)}
-.btn-contorno{border-color:var(--branco);color:var(--branco);background:transparent}
-.btn-cor{background:var(--cor);color:var(--branco);width:100%}
-.btn:hover{filter:brightness(1.08)}
+.btn-largo{width:100%}
+.btn-gigante{min-height:60px;padding:16px 30px;font-size:1.06rem;box-shadow:0 6px 0 var(--cor-escura)}
+.btn-gigante svg,.btn svg{width:20px;height:20px}
+.nota-btn{margin-top:10px;font-size:.8rem;color:var(--cinza)}
+
+/* ---------- herói ---------- */
+.heroi{padding:48px 0 28px;background:radial-gradient(1200px 420px at 85% -10%,var(--cor-suave),transparent 70%),var(--fundo)}
+.heroi-grade{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.chapeu{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;padding:6px 12px;border-radius:999px;background:var(--branco);border:1px solid var(--linha);font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--cor)}
+.chapeu i{width:8px;height:8px;border-radius:50%;background:var(--alerta);box-shadow:0 0 0 0 rgba(163,38,27,.5);animation:pulso 2s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(163,38,27,.45)}70%{box-shadow:0 0 0 9px rgba(163,38,27,0)}100%{box-shadow:0 0 0 0 rgba(163,38,27,0)}}
+.heroi h1{font-size:clamp(1.9rem,4.6vw,3.3rem);font-weight:800;max-width:19ch;margin-bottom:16px}
+.heroi h1 em{font-style:normal;color:var(--cor)}
+.heroi .frase{font-size:clamp(1rem,1.5vw,1.15rem);color:var(--cinza);max-width:56ch;margin-bottom:24px}
+.heroi .frase strong{color:var(--texto)}
+.placar{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:22px;box-shadow:var(--sombra)}
+.placar small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza)}
+.placar .valor{display:block;font-size:clamp(2.2rem,5vw,3rem);font-weight:800;line-height:1.05;color:var(--alerta);margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.placar .valor span{font-size:.45em;color:var(--cinza);font-weight:700}
+.placar p{font-size:.88rem;color:var(--cinza)}
+.placar ul{list-style:none;margin:14px 0 16px;display:grid;gap:8px;font-size:.86rem}
+.placar li{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;border-radius:10px;background:var(--fundo)}
+.placar li b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.placar .rodape-placar{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:.78rem;color:var(--cinza);border-top:1px solid var(--linha);padding-top:12px}
+.placar .rodape-placar a{color:var(--cor);font-weight:800}
+
+/* ---------- selos ---------- */
+.selos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.selos li{display:flex;gap:12px;align-items:flex-start;background:var(--branco);border:1px solid var(--linha);border-radius:14px;padding:14px}
+.selos .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--cor-clara);color:var(--cor);display:grid;place-items:center}
+.selos .ic svg{width:22px;height:22px}
+.selos b{display:block;font-size:.92rem;line-height:1.25;margin-bottom:2px}
+.selos span{font-size:.78rem;color:var(--cinza);line-height:1.4;display:block}
+.interno{margin-top:14px;padding:12px 16px;border-left:4px solid var(--cor);background:var(--branco);border-radius:10px;font-size:.86rem;color:var(--texto);line-height:1.5}
+.interno b{color:var(--cor)}
+
+/* ---------- blocos ---------- */
 section.bloco{padding:64px 0}
 section.bloco.alt{background:var(--branco)}
-.cabeca{margin-bottom:30px}
+.cabeca{margin-bottom:24px}
 .olho{display:block;margin-bottom:8px;color:var(--cor);font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.planos .olho{color:var(--texto)}
-.cabeca h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin-bottom:10px}
+.cabeca h2{font-size:clamp(1.5rem,3.4vw,2.3rem);margin-bottom:10px}
 .cabeca p{color:var(--cinza)}
-.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none}
-.cartao{background:var(--branco);border:1px solid var(--linha);border-top:4px solid var(--cor);border-radius:12px;padding:22px 20px}
-.alt .cartao{background:var(--fundo)}
-.cartao h3{font-size:1.05rem;margin-bottom:6px}
-.cartao p{color:var(--cinza);font-size:.95rem}
-.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;counter-reset:passo}
-.passos li{counter-increment:passo;padding:22px 20px;border-radius:12px;background:var(--cor-clara)}
-.passos li::before{content:counter(passo);display:grid;place-items:center;width:36px;height:36px;margin-bottom:12px;border-radius:50%;background:var(--cor);color:var(--branco);font-weight:800}
-.passos h3{font-size:1.05rem;margin-bottom:6px}
-.passos p{font-size:.95rem}
-.planos{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding:28px;border-radius:16px;background:var(--cor-clara)}
-.planos h2{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:10px}
-.planos ul{list-style:none;display:grid;gap:8px}
-.planos li{padding-left:24px;position:relative}
-.planos li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:2px;background:var(--cor);transform:skewX(-10deg)}
+
+/* ---------- torre de controle ---------- */
+.torre{background:var(--branco);border:1px solid var(--linha);border-radius:20px;box-shadow:var(--sombra);overflow:hidden}
+.torre-topo{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--linha);background:linear-gradient(180deg,#FFFCFA,var(--branco))}
+.torre-topo strong{font-size:1rem}
+.torre-topo small{display:block;font-size:.74rem;color:var(--cinza)}
+.ficticio{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--atencao-claro);color:var(--atencao);font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.torre-corpo{padding:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.kpi{border:1px solid var(--linha);border-radius:14px;padding:14px;background:var(--branco);position:relative;overflow:hidden}
+.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--linha)}
+.kpi.k-alerta::before{background:var(--alerta)}
+.kpi.k-atencao::before{background:var(--atencao)}
+.kpi.k-ok::before{background:var(--ok)}
+.kpi small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+.kpi b{display:block;font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.15;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.kpi.k-alerta b{color:var(--alerta)}
+.kpi span{display:block;font-size:.78rem;color:var(--cinza);line-height:1.35}
+.kpi .barra{height:6px;border-radius:99px;background:var(--linha);margin-top:8px;overflow:hidden}
+.kpi .barra i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.titulo-lista{max-width:none;display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);margin:0 0 10px}
+.titulo-lista span{letter-spacing:0;text-transform:none;font-weight:600}
+
+/* matriz */
+.matriz{list-style:none;display:grid;gap:8px}
+.m-cab,.m-linha{display:grid;grid-template-columns:1.5fr repeat(6,1fr);gap:6px;align-items:stretch}
+.m-cab{font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cinza);padding:0 8px 2px}
+.m-linha{width:100%;text-align:left;border:1px solid var(--linha);background:var(--branco);border-radius:14px;padding:8px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.m-linha:hover{border-color:var(--cor-circ);box-shadow:0 6px 18px rgba(168,75,37,.12);transform:translateY(-1px)}
+.m-obra{display:flex;flex-direction:column;justify-content:center;padding:4px 6px;min-width:0}
+.m-obra b{font-size:.88rem;line-height:1.25}
+.m-obra span{font-size:.74rem;color:var(--cinza)}
+.m-obra .abrir{margin-top:4px;color:var(--cor);font-weight:800;font-size:.72rem}
+.cel{border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:2px;font-size:.72rem;position:relative;min-height:74px}
+.cel .nome-etapa{display:none;font-weight:700;font-size:.7rem}
+.cel b{font-size:1.05rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.cel .rot{font-weight:700}
+.cel .prev{color:inherit;opacity:.8;font-size:.68rem}
+.cel .desvio{position:absolute;top:6px;right:6px;padding:1px 6px;border-radius:999px;background:var(--alerta);color:var(--branco);font-size:.62rem;font-weight:800}
+.c-concluida{background:var(--ok-claro);color:var(--ok)}
+.c-montando{background:var(--atencao-claro);color:var(--atencao)}
+.c-fabrica{background:#ECE9E4;color:var(--cinza)}
+.c-fora{background:repeating-linear-gradient(135deg,#F5F3EF 0 6px,#ECE9E4 6px 12px);color:var(--cinza)}
+.c-bloqueada{background:var(--alerta-claro);color:var(--alerta)}
+.c-prazo-ok{background:var(--ok-claro);color:var(--ok)}
+.c-prazo-ruim{background:var(--alerta-claro);color:var(--alerta)}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.72rem;color:var(--cinza);margin-top:12px;list-style:none}
+.legenda i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+
+/* gaveta */
+.veu{position:fixed;inset:0;z-index:80;background:rgba(34,32,30,.42);opacity:0;transition:opacity .25s}
+.veu.aberto{opacity:1}
+.gaveta{position:fixed;z-index:90;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--fundo);box-shadow:-20px 0 50px rgba(0,0,0,.2);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.gaveta.aberta{transform:none}
+.g-topo{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:16px 18px;background:var(--branco);border-bottom:1px solid var(--linha)}
+.g-topo h3{font-size:1.1rem}
+.g-topo small{display:block;color:var(--cinza);font-size:.78rem}
+.fechar{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--linha);background:var(--branco);font-size:1.4rem;line-height:1}
+.g-corpo{flex:1;overflow-y:auto;padding:16px 18px 28px;display:grid;gap:14px;align-content:start;-webkit-overflow-scrolling:touch}
+.g-card{background:var(--branco);border:1px solid var(--linha);border-radius:14px;padding:14px}
+.g-card h4{font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
+.g-card h4 span{letter-spacing:0;text-transform:none;font-weight:600}
+.bloqueio{border:2px solid var(--alerta);background:#FFF8F7}
+.bloqueio h4{color:var(--alerta)}
+.carimbo{display:inline-block;transform:rotate(-2deg);border:2px dashed var(--alerta);color:var(--alerta);border-radius:8px;padding:6px 10px;font-weight:800;font-size:.8rem;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.contador{display:flex;align-items:baseline;gap:8px;margin:4px 0 8px}
+.contador b{font-size:2rem;line-height:1;color:var(--alerta);font-variant-numeric:tabular-nums}
+.bloqueio p{font-size:.84rem;color:var(--cinza);margin-bottom:10px}
+.nt-ok{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--ok-claro);color:var(--ok);font-size:.8rem;font-weight:700;word-break:break-all}
+.nt-ok small{display:block;font-weight:600;color:var(--cinza);word-break:normal;margin-top:4px}
+.linhas{list-style:none;display:grid;gap:8px;font-size:.84rem}
+.linhas li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;background:var(--fundo)}
+.linhas li span:first-child{min-width:0}
+.linhas small{display:block;color:var(--cinza);font-size:.74rem}
+.tag{flex:none;padding:3px 9px;border-radius:999px;font-size:.7rem;font-weight:800;white-space:nowrap}
+.t-ok{background:var(--ok-claro);color:var(--ok)}
+.t-parado{background:var(--alerta-claro);color:var(--alerta)}
+.t-atencao{background:var(--atencao-claro);color:var(--atencao)}
+.barra-pecas{display:flex;height:34px;border-radius:10px;overflow:hidden;margin-bottom:8px}
+.barra-pecas button{border:0;min-width:28px;font-size:.72rem;font-weight:800;color:var(--branco);transition:flex-grow .6s,opacity .2s}
+.barra-pecas button[aria-pressed="true"]{box-shadow:inset 0 0 0 3px var(--texto)}
+.barra-pecas.filtrando button[aria-pressed="false"]{opacity:.35}
+.p-montado{background:var(--ok)}
+.p-obra{background:var(--transito)}
+.p-avaria{background:var(--alerta)}
+.p-fabrica{background:#A7A29A}
+.planta-wrap{overflow-x:auto;padding-bottom:4px}
+.planta{display:grid;gap:6px;min-width:300px}
+.planta .eixo{font-size:.68rem;font-weight:800;color:var(--cinza);display:grid;place-items:center}
+.pilar{aspect-ratio:1;border:0;border-radius:8px;min-height:36px;font-size:.62rem;font-weight:800;color:var(--branco);transition:opacity .2s,transform .15s}
+.pilar:hover{transform:scale(1.06)}
+.pilar[aria-pressed="true"]{outline:3px solid var(--texto);outline-offset:2px}
+.pilar.apagado{opacity:.15}
+.pilar.p-fabrica{color:var(--texto)}
+.ficha{margin-top:10px;background:var(--fundo);border-radius:10px;padding:10px 12px;font-size:.82rem;min-height:56px}
+.ficha b{display:block}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.fotos span{aspect-ratio:4/3;border-radius:8px;background:linear-gradient(135deg,var(--broto),var(--linha));display:grid;place-items:center;font-size:.62rem;font-weight:700;color:var(--cinza)}
+.autor{font-size:.76rem;color:var(--cinza)}
+.audio{display:flex;gap:8px;align-items:flex-start;background:var(--fundo);border-radius:10px;padding:8px 10px;font-size:.8rem;margin-top:8px}
+.audio b{white-space:nowrap}
+
+/* ---------- simulador ---------- */
+.sim{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.sim-form{background:var(--fundo);border:1px solid var(--linha);border-radius:18px;padding:22px;display:grid;gap:22px;align-content:start}
+.sim-form .exemplo{font-size:.8rem;color:var(--cinza)}
+.deslize label{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-weight:700;font-size:.92rem;margin-bottom:4px}
+.deslize output{font-size:1.15rem;font-weight:800;color:var(--cor);white-space:nowrap;font-variant-numeric:tabular-nums}
+.deslize .dica{display:block;font-size:.76rem;color:var(--cinza);margin-bottom:6px}
+.deslize input[type=range]{width:100%;height:44px;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+.deslize input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--cor) var(--p,50%),var(--linha) var(--p,50%))}
+.deslize input[type=range]::-moz-range-track{height:8px;border-radius:99px;background:var(--linha)}
+.deslize input[type=range]::-moz-range-progress{height:8px;border-radius:99px;background:var(--cor)}
+.deslize input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:var(--branco);border:3px solid var(--cor);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.deslize input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--branco);border:3px solid var(--cor)}
+.deslize .faixa-lim{display:flex;justify-content:space-between;font-size:.7rem;color:var(--cinza)}
+.resultado{background:var(--branco);border:2px solid var(--cor);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.resultado .grande span{display:block;font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+.resultado .grande b{display:block;font-size:clamp(2.2rem,6vw,3rem);line-height:1.1;color:var(--alerta);font-variant-numeric:tabular-nums;margin:4px 0 12px}
+.resultado .linha{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linha);font-size:.92rem}
+.resultado .linha b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.resultado .grande b#rAno{color:var(--ok)}
+.equivale{font-size:.9rem;margin-bottom:8px}
+.equivale strong{color:var(--ok)}
+#rPayback{color:var(--ok)}
+.blindar{margin-top:16px;width:100%;justify-content:center;text-align:center}
+.resultado{justify-content:center}
+.resultado .linha.retorno-linha{flex-wrap:wrap;row-gap:2px}
+.resultado .linha.retorno-linha b{white-space:normal}
+.privado{margin-top:12px;font-size:.76rem;color:var(--cinza)}
+
+/* ---------- comparativo ---------- */
+.comparar{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lado{border-radius:18px;padding:22px 20px 20px;position:relative}
+.lado h3{font-size:1.15rem;margin-bottom:4px}
+.lado .sub{font-size:.86rem;margin-bottom:14px;color:var(--cinza)}
+.lado.antes{background:#ECE9E4}
+.lado.depois{background:var(--branco);border:2px solid var(--cor)}
+.lado .rotulo{position:absolute;top:-12px;left:20px;padding:3px 12px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.antes .rotulo{background:var(--cinza);color:var(--branco)}
+.depois .rotulo{background:var(--cor);color:var(--branco)}
+.chat{background:#DAD6CF;border-radius:12px;padding:10px;display:grid;gap:6px;font-size:.8rem}
+.chat-topo{display:flex;justify-content:space-between;font-weight:800;font-size:.78rem;padding:2px 4px 6px;border-bottom:1px solid rgba(0,0,0,.08)}
+.chat-topo span{font-weight:600;color:var(--cinza)}
+.msg{max-width:86%;background:var(--branco);border-radius:10px;padding:6px 10px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.msg.eu{justify-self:end;background:#F1EEE8}
+.msg i{display:block;font-style:normal;font-size:.66rem;font-weight:700;color:var(--cinza)}
+.msg .falha{color:var(--alerta);font-weight:700}
+.onda{display:inline-block;height:14px;vertical-align:middle;background:repeating-linear-gradient(90deg,var(--cinza) 0 2px,transparent 2px 5px);opacity:.5;border-radius:2px}
+.planilha{margin-top:10px;background:var(--branco);border-radius:10px;overflow:hidden;font-size:.72rem}
+.planilha-topo{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;background:#CFCAC2;font-weight:700}
+.planilha-topo span{color:var(--alerta)}
+.planilha table{width:100%;border-collapse:collapse}
+.planilha td,.planilha th{border:1px solid var(--linha);padding:4px 6px;text-align:left}
+.planilha th{background:var(--fundo)}
+.riscado{text-decoration:line-through;color:var(--cinza)}
+.dores{list-style:none;display:grid;gap:6px;margin-top:14px;font-size:.88rem}
+.dores li{padding-left:22px;position:relative}
+.dores li::before{content:"✕";position:absolute;left:2px;color:var(--alerta);font-weight:800}
+.ganhos li::before{content:"✓";color:var(--ok)}
+.alertas{list-style:none;display:grid;gap:8px}
+.alertas li{border:1px solid var(--linha);border-left:5px solid var(--alerta);background:var(--branco);border-radius:10px;padding:9px 12px;font-size:.82rem;font-weight:700}
+.alertas li.atencao{border-left-color:var(--atencao)}
+.alertas li.info{border-left-color:var(--ok)}
+.alertas .quando{display:block;font-size:.7rem;font-weight:600;color:var(--cinza)}
+.mini{border:1px solid var(--linha);border-radius:12px;padding:12px;background:var(--fundo)}
+.mini-kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.mini-kpis div{background:var(--branco);border:1px solid var(--linha);border-radius:10px;padding:8px 10px}
+.mini-kpis b{display:block;font-size:1.1rem}
+.mini-kpis .r{color:var(--alerta)}
+.mini-kpis span{font-size:.72rem;color:var(--cinza)}
+
+/* ---------- cta / contato ---------- */
+.faixa-cta{background:var(--cor);color:var(--branco);padding:44px 0;text-align:center}
+.faixa-cta h2{color:var(--branco);font-size:clamp(1.4rem,3.2vw,2rem);margin:0 auto 8px;max-width:30ch}
+.faixa-cta p{margin:0 auto 18px;opacity:.92}
+.faixa-cta .acoes{justify-content:center}
+.faixa-cta .btn-gigante{box-shadow:0 6px 0 rgba(0,0,0,.2)}
 .contato-grade{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:start}
-.canais{list-style:none;display:grid;gap:10px;margin-top:18px}
+.planos-lista{list-style:none;display:grid;gap:8px;margin-top:16px;font-size:.92rem}
+.planos-lista li{padding-left:24px;position:relative}
+.planos-lista li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:2px;background:var(--cor);transform:skewX(-10deg)}
+.canais{list-style:none;display:grid;gap:6px;margin-top:18px}
 .canais a{display:inline-block;padding:6px 0;font-weight:700;color:var(--cor)}
 .form{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:24px}
 .campo{margin-bottom:14px}
-.campo label{display:block;margin-bottom:6px;font-size:.85rem;font-weight:700}
-.campo input,.campo select,.campo textarea{width:100%;min-height:48px;padding:11px 12px;border:1px solid #9F9A91;border-radius:8px;background:var(--branco)}
-.campo textarea{min-height:96px;resize:vertical}
-.campo input:focus,.campo select:focus,.campo textarea:focus{outline:3px solid var(--cor-clara);border-color:var(--cor)}
+.campo label{display:block;margin-bottom:6px;font-size:.88rem;font-weight:700}
+.campo input,.campo select{width:100%;min-height:50px;padding:11px 12px;border:1px solid #9F9A91;border-radius:8px;background:var(--branco);font-size:1rem}
+.campo input:focus,.campo select:focus{outline:3px solid var(--cor-clara);border-color:var(--cor)}
 .aviso{margin-top:12px;font-size:.8rem;color:var(--cinza)}
 .estado{margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--cor-clara);font-size:.9rem;font-weight:700}
 .estado a{color:var(--cor)}
 .rodape{padding:32px 0 40px;background:#22201E;color:#E9E5DD;font-size:.88rem}
 .rodape .container{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
 .rodape a{display:inline-block;padding:6px 0;color:var(--branco)}
+.barra-fixa{display:none}
+
+/* entrada suave */
+.surge{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.surge.visto{opacity:1;transform:none}
+
+.heroi-grade>*,.sim>*,.comparar>*,.contato-grade>*{min-width:0}
+
+@media (max-width:1000px){
+  .selos{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+}
 @media (max-width:860px){
   .menu{display:none}
-  .grade,.passos{grid-template-columns:1fr}
-  .planos,.contato-grade{grid-template-columns:1fr}
+  .heroi{padding:28px 0 20px}
+  .heroi-grade,.sim,.comparar,.contato-grade{grid-template-columns:1fr}
+  .acoes .btn{width:100%}
+  .m-cab{display:none}
+  .m-linha{grid-template-columns:repeat(3,1fr);padding:10px}
+  .m-obra{grid-column:1/-1;padding:2px 2px 6px}
+  .cel .nome-etapa{display:block}
+  .cel{min-height:0}
+  .cel .desvio{position:static;align-self:flex-start;margin-top:3px}
+  .barra-fixa{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(245,243,239,.96);border-top:1px solid var(--linha);transform:translateY(110%);transition:transform .2s}
+  .barra-fixa.visivel{transform:none}
+  .barra-fixa .btn{width:100%;min-height:52px}
+  .rodape{padding-bottom:96px}
+  .gaveta{top:auto;width:100%;height:92vh;height:92dvh;border-radius:20px 20px 0 0;transform:translateY(102%)}
 }
 @media (max-width:420px){
   .marca span{font-size:.95rem}
-  .etiqueta{font-size:.66rem;padding-right:10px}
-  .abertura{padding:40px 0 56px}
-  section.bloco{padding:48px 0}
+  .etiqueta{font-size:.64rem;padding-right:10px}
+  section.bloco{padding:44px 0}
+  .selos{grid-template-columns:1fr}
+  .kpis{gap:8px}
+  .kpi{padding:12px 10px 12px 14px}
+  .torre-corpo{padding:12px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:359px){.etiqueta{display:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .surge{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
@@ -110,60 +348,216 @@ section.bloco.alt{background:var(--branco)}
   <div class="container">
     <a class="marca" href="./" aria-label="Prumo e Rumo · Pré-moldados, início"><svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><defs><mask id="mpremoldados" maskUnits="userSpaceOnUse" x="-50" y="-50" width="300" height="300"><rect x="-50" y="-50" width="300" height="300" fill="#fff"/><polygon points="41,22 71,22 71,160 56,188 41,160" fill="#000" stroke="#000" stroke-width="14" stroke-linejoin="round"/><path d="M56 37 H98 A31 31 0 0 1 98 99 H56" stroke="#000" stroke-width="44" fill="none"/></mask></defs><g transform="translate(14 0) skewX(-10)"><g mask="url(#mpremoldados)" fill="none" stroke="#D0CAC1" stroke-width="30"><path d="M96 29 V178"/><path d="M96 44 H134 A31 31 0 0 1 134 106 H96"/><path d="M120 106 L160 178"/></g><polygon points="41,22 71,22 71,160 56,188 41,160" fill="#F5F3EF"/><path d="M56 37 H98 A31 31 0 0 1 98 99 H66" stroke="#F5F3EF" stroke-width="30" fill="none"/></g></svg><span>Prumo e Rumo</span></a>
     <span class="etiqueta"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(4 0) skewX(-10)"><path d="M9 22 V41 H39 V22" fill="none" stroke="#A84B25" stroke-width="6"/><rect x="17" y="4" width="14" height="30" fill="#A84B25"/></g></svg>Pré-moldados</span>
-    <nav class="menu" aria-label="Nesta página"><a href="#para-quem">Para quem</a><a href="#o-que-vem">O que vem</a><a href="#planos">Planos</a><a href="#interesse">Lista de interesse</a></nav>
+    <nav class="menu" aria-label="Nesta página"><a href="#painel">Painel</a><a href="#simulador">Simulador</a><a href="#comparativo">Antes × depois</a><a href="#interesse">Lista de interesse</a><a class="menu-cta" href="/demonstracao-premoldados/">Testar agora</a></nav>
   </div>
 </header>
 <main id="conteudo">
 
-<section class="abertura" aria-labelledby="titulo">
+<!-- 1 · Herói: promessa em dinheiro e prazo -->
+<section class="heroi" aria-labelledby="titulo">
   <div class="container">
-    <span class="selo">Em breve</span>
-    <h1 id="titulo">A montagem da estrutura pré-moldada sob controle, no canteiro.</h1>
-    <p class="frase">Para quem monta estruturas pré-moldadas: equipe, equipamentos, compras, peças recebidas e diário de obra. Estamos montando o sistema com montadoras do setor. Entre na lista para conhecer primeiro.</p>
-    <div class="acoes">
-      <a class="btn btn-claro" href="#interesse">Entrar na lista de interesse</a>
-      <a class="btn btn-contorno" href="#o-que-vem">Ver o que vem</a>
-    </div>
-  </div>
-</section>
-
-<section class="bloco" id="para-quem" aria-labelledby="t-quem">
-  <div class="container">
-    <div class="cabeca"><span class="olho">Para quem é</span><h2 id="t-quem">Para quem monta estruturas pré-moldadas em campo.</h2></div>
-    <ul class="grade"><li class="cartao"><h3>Direção da montadora</h3><p>Cada montagem em andamento, a equipe e os equipamentos alocados e o que já foi montado, numa tela só.</p></li><li class="cartao"><h3>Encarregado de montagem</h3><p>Equipe do dia, guindaste e equipamentos, peças que chegaram e o diário preenchido pelo celular.</p></li><li class="cartao"><h3>Compras e administrativo</h3><p>Pedidos de material e serviços da montagem, com o que foi pedido, aprovado e recebido.</p></li></ul>
-  </div>
-</section>
-
-<section class="bloco alt" id="o-que-vem" aria-labelledby="t-vem">
-  <div class="container">
-    <div class="cabeca"><span class="olho">O que vem na primeira versão</span><h2 id="t-vem">Da chegada da peça à estrutura montada.</h2></div>
-    <ul class="grade"><li class="cartao"><h3>Equipe de montagem</h3><p>Quem está em cada montagem, presença do dia e documentos da equipe em dia.</p></li><li class="cartao"><h3>Equipamentos</h3><p>Guindastes, caminhões e ferramentas: onde estão, quem usa e quando volta.</p></li><li class="cartao"><h3>Compras</h3><p>Pedido, aprovação e recebimento do material e dos serviços da montagem.</p></li><li class="cartao"><h3>Peças recebidas</h3><p>Conferência de cada peça que chega no canteiro, com foto e anotação de avaria.</p></li><li class="cartao"><h3>Peças montadas</h3><p>O que já foi montado e o que falta, peça por peça, sempre atualizado.</p></li><li class="cartao"><h3>Diário de obra</h3><p>Clima, equipe, equipamentos, ocorrências e fotos do dia, feito pelo celular.</p></li></ul>
-  </div>
-</section>
-
-<section class="bloco" id="planos" aria-labelledby="t-planos">
-  <div class="container">
-    <div class="planos">
+    <div class="heroi-grade">
       <div>
-        <span class="olho">Planos</span>
-        <h2 id="t-planos">Preço por montagem ativa.</h2>
-        <p>Quem está na lista recebe a proposta primeiro e pode participar do piloto.</p>
+        <span class="chapeu"><i aria-hidden="true"></i>Para pré-moldadoras e montadoras · uso interno</span>
+        <h1 id="titulo">Cada dia de guindaste parado é <em>dinheiro que não volta</em>. Veja o atraso antes que ele aconteça.</h1>
+        <p class="frase"><strong>Controle cada pilar, cada guindaste e cada dia de montagem em tempo real</strong>, sem planilha e sem foto perdida no WhatsApp. A torre de controle mostra onde a montagem vai travar, quanto isso custa por dia, o que sobra de margem e quem da sua equipe precisa agir.</p>
+        <div class="acoes">
+          <a class="btn btn-cor btn-gigante" id="ctaTestar" href="/demonstracao-premoldados/">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            Testar agora, sem cadastro
+          </a>
+          <a class="btn btn-contorno" href="#simulador">Quanto custa 1 dia parado?</a>
+        </div>
+        <p class="nota-btn">Demonstração com dados fictícios. Ao abrir, toque em “Pré-moldados” e escolha diretoria, gestão ou encarregado. Não pede nome, e-mail nem senha.</p>
       </div>
-      <ul>
-        <li>Cobrança pelo número de montagens em andamento</li>
-        <li>Escritório e equipe de campo no mesmo sistema</li>
-        <li>Piloto acompanhado com montadoras da lista</li>
-      </ul>
+
+      <aside class="placar" aria-labelledby="placarTitulo">
+        <small id="placarTitulo">Exemplo · 1 dia de guindaste parado</small>
+        <b class="valor" id="placarValor">R$ 9.840<span> /dia</span></b>
+        <p>Peça que não chegou, frente não liberada ou peça com avaria: a conta chega no fim do mês.</p>
+        <ul>
+          <li><span>Guindaste 90 t locado</span><b>R$ 6.800</b></li>
+          <li><span>8 pessoas esperando × R$ 380</span><b>R$ 3.040</b></li>
+          <li><span>3 dias assim por mês</span><b>R$ 29.520</b></li>
+        </ul>
+        <div class="rodape-placar"><span>Valores de exemplo.</span><a href="#simulador">Fazer a conta com os meus números</a></div>
+      </aside>
+    </div>
+
+    <ul class="selos" aria-label="O que o Prumo e Rumo garante na montagem">
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Proteção contratual</b><span>Frente não liberada e espera registradas com data, hora e foto: prova para cobrar o atraso de quem causou.</span></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 20h18M6 20V8l6-4 6 4v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11.5V13l1 .8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><div><b>Controle de locação</b><span>Guindaste e munck operando ou parados, com motivo e custo por dia. Sem surpresa na fatura.</span></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="currentColor"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="currentColor"/><rect x="14" y="14" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><div><b>Rastreio peça a peça</b><span>Cada pilar, viga e terça: na fábrica, a caminho, na obra, montada ou com avaria.</span></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10h6M9 13.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Diário via WhatsApp</b><span>Foto e áudio do encarregado viram o diário do dia, e o resumo sai pronto para mandar no grupo da sua equipe.</span></div></li>
+    </ul>
+    <p class="interno"><b>Ferramenta 100% interna da sua empresa.</b> Quem usa: diretoria, supervisão e gerência de montagem, gestores de campo e montadores. Custos, margem e problemas da montagem ficam só com a sua equipe. O cliente não entra no sistema; quando for preciso, a sua empresa gera o documento em PDF e envia.</p>
+  </div>
+</section>
+
+<!-- 2 · Painel interativo (Torre de Controle) -->
+<section class="bloco alt" id="painel" aria-labelledby="t-painel">
+  <div class="container">
+    <div class="cabeca surge">
+      <span class="olho">Torre de controle · clique e explore</span>
+      <h2 id="t-painel">Todas as montagens numa tela. O problema aparece antes do prejuízo.</h2>
+      <p>Toque numa montagem para abrir a gaveta: equipamentos, equipe, cargas, diário de hoje e a planta com cada pilar.</p>
+    </div>
+
+    <div class="torre surge" role="region" aria-label="Painel de demonstração com dados fictícios">
+      <div class="torre-topo">
+        <div><strong>Torre de controle · Pré-moldados</strong><small>Hoje, 10:42 · 3 montagens</small></div>
+        <span class="ficticio">Demonstração · dados fictícios</span>
+      </div>
+      <div class="torre-corpo">
+        <div class="kpis">
+          <div class="kpi k-atencao"><small>Montagens em execução</small><b>3</b><span><strong>2 com alerta</strong> agora</span></div>
+          <div class="kpi k-alerta"><small>Risco de ociosidade hoje</small><b>R$ 11.740/dia</b><span>Equipamento locado parado + equipe esperando</span></div>
+          <div class="kpi k-ok"><small>Eficiência de montagem</small><b>214 de 340</b><span>peças montadas (63%) · +31 nas últimas 72 h</span><div class="barra"><i data-largura="63%"></i></div></div>
+          <div class="kpi k-alerta"><small>Gargalo crítico ativo</small><b>Frente não liberada</b><span>CD Exemplo B · há 3 dias</span></div>
+        </div>
+
+        <p class="titulo-lista">Avanço físico por etapa <span>toque na linha para abrir</span></p>
+        <div class="m-cab" aria-hidden="true"><span>Montagem</span><span>Estaqueamento</span><span>Fundação</span><span>Estrutura</span><span>Cobertura</span><span>Calhas / linha de vida</span><span>Geral e prazo</span></div>
+        <ul class="matriz" id="matriz"></ul>
+        <ul class="legenda" aria-hidden="true"><li><i class="c-concluida"></i>Concluída</li><li><i class="c-montando"></i>Montando</li><li><i class="c-fabrica"></i>Na fábrica</li><li><i class="c-bloqueada"></i>Bloqueada</li><li><i class="c-fora"></i>Fora do escopo</li><li><i style="background:var(--alerta)"></i>Desvio em dias</li></ul>
+      </div>
+    </div>
+    <p class="nota-btn" style="margin-top:14px">Amostra do painel. Para usar com perfis de diretoria, supervisão e campo, <a href="/demonstracao-premoldados/" style="color:var(--cor);font-weight:800">abra a demonstração completa</a>.</p>
+  </div>
+</section>
+
+<div class="veu" id="veu" hidden></div>
+<aside class="gaveta" id="gaveta" role="dialog" aria-modal="true" aria-labelledby="gTitulo" hidden>
+  <div class="g-topo">
+    <div><h3 id="gTitulo">Montagem</h3><small id="gSub"></small></div>
+    <button class="fechar" id="gFechar" type="button" aria-label="Fechar">×</button>
+  </div>
+  <div class="g-corpo" id="gCorpo"></div>
+</aside>
+
+<!-- 3 · Simulador -->
+<section class="bloco" id="simulador" aria-labelledby="t-sim">
+  <div class="container">
+    <div class="cabeca surge">
+      <span class="olho">Simulador</span>
+      <h2 id="t-sim">Quanto custa 1 dia de guindaste parado?</h2>
+      <p>Arraste os controles. A conta é feita aqui na tela: nada é enviado nem guardado.</p>
+    </div>
+    <div class="sim surge">
+      <form class="sim-form" id="formSim" autocomplete="off" onsubmit="return false">
+        <p class="exemplo">Começa com valores de exemplo. Ajuste para a sua realidade.</p>
+        <div class="deslize">
+          <label for="sDiaria">Custo diário (guindaste + equipe de montagem) <output for="sDiaria" id="oDiaria">R$ 4.500 / dia</output></label>
+          <input id="sDiaria" type="range" min="2500" max="15000" step="500" value="4500">
+          <div class="faixa-lim" aria-hidden="true"><span>R$ 2.500</span><span>R$ 8.500</span><span>R$ 15.000</span></div>
+        </div>
+        <div class="deslize">
+          <label for="sObras">Obras simultâneas na sua operação <output for="sObras" id="oObras">3 obras</output></label>
+          <input id="sObras" type="range" min="1" max="15" step="1" value="3">
+          <div class="faixa-lim" aria-hidden="true"><span>1 obra</span><span>8 obras</span><span>15 obras</span></div>
+        </div>
+        <div class="deslize">
+          <label for="sDias">Dias de ociosidade / atraso evitados por obra (ao ano) <output for="sDias" id="oDias">3 dias / obra</output></label>
+          <input id="sDias" type="range" min="1" max="10" step="1" value="3">
+          <div class="faixa-lim" aria-hidden="true"><span>1 dia (conservador)</span><span>5 dias</span><span>10 dias</span></div>
+        </div>
+      </form>
+
+      <div class="resultado" aria-live="polite">
+        <div class="grande"><span>Economia direta estimada / ano</span><b id="rAno">R$ 40.500</b></div>
+        <p class="equivale" id="rEquivale">Equivalente a <strong>9 diárias inteiras</strong> de guindaste e equipe salvas no ano.</p>
+        <div class="linha retorno-linha"><span>Retorno sobre o investimento</span><b id="rPayback">Se paga em 1,4 dias evitados</b></div>
+        <a class="btn btn-cor blindar" href="#interesse">Quero blindar minha margem agora</a>
+        <p class="privado">Conta feita no seu aparelho. Esta página não salva, não envia e não registra os valores.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="bloco alt" id="interesse" aria-labelledby="t-interesse">
+<!-- 4 · Comparativo -->
+<section class="bloco alt" id="comparativo" aria-labelledby="t-comp">
+  <div class="container">
+    <div class="cabeca surge">
+      <span class="olho">Jeito antigo × com o Prumo e Rumo</span>
+      <h2 id="t-comp">Do grupo da obra para uma torre de controle que avisa.</h2>
+      <p>Ilustração genérica. Nomes, conversas e números são fictícios.</p>
+    </div>
+    <div class="comparar">
+      <div class="lado antes surge">
+        <span class="rotulo">Jeito antigo</span>
+        <h3>Conversas de WhatsApp e planilha velha</h3>
+        <p class="sub">Áudio de 2 minutos, foto que não abre e ninguém sabe o que já foi montado.</p>
+        <div class="chat" aria-label="Exemplo de conversa em grupo de mensagens">
+          <div class="chat-topo">Grupo da obra <span>27 participantes</span></div>
+          <div class="msg"><i>Encarregado · 07:31</i>▶ <span class="onda" style="width:80px"></span> 1:47</div>
+          <div class="msg"><i>Escritório · 07:58</i>alguém sabe se a viagem 09 saiu??</div>
+          <div class="msg"><i>Encarregado · 08:16</i><span class="falha">📷 Foto não disponível</span></div>
+          <div class="msg"><i>Fábrica · 09:40</i>qual peça trincou? manda o código</div>
+          <div class="msg eu"><i>Diretoria · 11:02</i>o guindaste tá parado desde que horas?</div>
+          <div class="msg"><i>Encarregado · 11:30</i>▶ <span class="onda" style="width:60px"></span> 2:13</div>
+        </div>
+        <div class="planilha" aria-label="Exemplo de planilha desatualizada">
+          <div class="planilha-topo">montagem_FINAL_v3_ok.xlsx <span>atualizada há 9 dias</span></div>
+          <table><thead><tr><th>Peça</th><th>Situação</th><th>Data</th></tr></thead>
+            <tbody><tr><td>P-14</td><td>montada?</td><td>02/12</td></tr><tr><td>P-15</td><td class="riscado">na fábrica</td><td>—</td></tr><tr><td>T-03</td><td>???</td><td>—</td></tr></tbody></table>
+        </div>
+        <ul class="dores">
+          <li>O custo do guindaste parado só aparece na fatura</li>
+          <li>Frente não liberada vira “palavra contra palavra”</li>
+          <li>Foto da avaria some no meio de 200 mensagens</li>
+        </ul>
+      </div>
+
+      <div class="lado depois surge">
+        <span class="rotulo">Com o Prumo e Rumo</span>
+        <h3>Uma tela, a mesma verdade da diretoria ao montador</h3>
+        <p class="sub">Cada informação no lugar dela, e o alerta chega antes do prejuízo.</p>
+        <div class="mini">
+          <div class="mini-kpis">
+            <div><b>18 de 32</b><span>pilares montados</span></div>
+            <div><b class="r">R$ 9.840/dia</b><span>guindaste e equipe parados</span></div>
+          </div>
+          <ul class="alertas">
+            <li><span class="quando">07:30 · agora</span>Guindaste parado: faltam as terças da viagem 09</li>
+            <li class="atencao"><span class="quando">08:15 · com 3 fotos</span>T-03 com trinca na aba · reposição pedida à fábrica</li>
+            <li class="info"><span class="quando">13/12 · 07:10 · registrado</span>Frente não liberada · carimbo de data e hora</li>
+          </ul>
+        </div>
+        <ul class="dores ganhos">
+          <li>Dia parado registrado com motivo e custo, no mesmo dia</li>
+          <li>Espera documentada com data, hora e foto</li>
+          <li>Foto e áudio presos à peça e ao dia, não ao grupo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa-cta" aria-labelledby="t-cta">
+  <div class="container">
+    <h2 id="t-cta">Veja com os próprios olhos. Leva 2 minutos.</h2>
+    <p>Sem cadastro, sem senha, com dados fictícios.</p>
+    <div class="acoes">
+      <a class="btn btn-claro btn-gigante" href="/demonstracao-premoldados/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        Testar agora, sem cadastro
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Lista de interesse pelo WhatsApp -->
+<section class="bloco" id="interesse" aria-labelledby="t-interesse">
   <div class="container contato-grade">
     <div>
       <span class="olho">Lista de interesse</span>
-      <h2 id="t-interesse" style="font-size:clamp(1.6rem,3.4vw,2.3rem);margin-bottom:10px">Quer conhecer antes do lançamento?</h2>
-      <p style="color:var(--cinza)">Deixe o contato da sua empresa. Avisamos quando a primeira versão estiver pronta para mostrar.</p>
+      <h2 id="t-interesse" style="font-size:clamp(1.5rem,3.4vw,2.3rem);margin-bottom:10px">Quer usar na sua próxima montagem?</h2>
+      <p style="color:var(--cinza)">Deixe o contato da sua empresa. Quem está na lista recebe a proposta primeiro e pode entrar no piloto.</p>
+      <ul class="planos-lista">
+        <li>Preço por montagem ativa</li>
+        <li>Diretoria, supervisão e campo no mesmo sistema, só para a sua equipe</li>
+        <li>Piloto acompanhado com montadoras da lista</li>
+      </ul>
       <ul class="canais">
         <li><a class="js-wa" href="#interesse" data-msg="Olá! Vim pela página Prumo e Rumo · Pré-moldados e quero entrar na lista de interesse.">WhatsApp (47) 99249-3055</a></li>
         <li><a href="mailto:contato@excellentsolucoes.com.br?subject=Prumo%20e%20Rumo%20%C2%B7%20Pr%C3%A9-moldados">contato@excellentsolucoes.com.br</a></li>
@@ -174,7 +568,7 @@ section.bloco.alt{background:var(--branco)}
       <div class="campo"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" data-rotulo="Empresa" autocomplete="organization" required></div>
       <div class="campo"><label for="cidade">Cidade e estado</label><input id="cidade" name="cidade" type="text" data-rotulo="Cidade e estado" autocomplete="address-level2" required></div>
       <div class="campo"><label for="volume">Montagens em andamento (aproximado)</label><select id="volume" name="volume" data-rotulo="Montagens em andamento (aproximado)" required><option value="">Escolha</option><option>1 ou 2</option><option>De 3 a 5</option><option>Mais de 5</option><option>Não sei informar</option></select></div>
-      <button class="btn btn-cor" type="submit">Entrar na lista pelo WhatsApp</button>
+      <button class="btn btn-cor btn-largo" type="submit">Entrar na lista pelo WhatsApp</button>
       <p class="aviso">Esta página não guarda os seus dados. A mensagem vai pelo WhatsApp ou pelo e-mail que você escolher.</p>
       <p class="estado" id="estadoForm" role="status" aria-live="polite" hidden></p>
     </form>
@@ -188,8 +582,340 @@ section.bloco.alt{background:var(--branco)}
     <a href="/">www.excellentsolucoes.com.br</a>
   </div>
 </footer>
+
+<div class="barra-fixa" id="barraFixa" aria-hidden="true">
+  <a class="btn btn-cor" href="/demonstracao-premoldados/" tabindex="-1">Testar agora, sem cadastro</a>
+</div>
+
 <script>
 (function () {
+  var moeda = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+
+  /* ---------- dados fictícios da torre de controle ---------- */
+  var ETAPAS = ['Estaqueamento', 'Fundação', 'Estrutura', 'Cobertura', 'Calhas / linha de vida'];
+  var ROT = { concluida: 'Concluída', montando: 'Montando', fabrica: 'Fábrica', fora: 'Fora do escopo', bloqueada: 'Bloqueada' };
+  var OBRAS = [
+    { id: 'a', nome: 'Galpão Logístico Exemplo A', local: 'Joinville/SC', alerta: 'Guindaste parado · faltam terças',
+      etapas: [['concluida', 100, '', '28/11'], ['concluida', 100, '', '05/12'], ['montando', 72, '+2d', '19/12'], ['fabrica', 15, '+2d', '09/01'], ['fabrica', 0, '', '16/01']],
+      prazo: { pct: 64, desvio: '+2d', data: '22/01', ruim: true },
+      equip: [['Guindaste 90 t', 'locado · R$ 6.800/dia', 'parado', 'Parado desde 07:30'], ['Munck 15 t', 'locado · R$ 1.200/dia', 'ok', 'Operando']],
+      equipe: [['Montagem (encarregado + 7)', '8 pessoas · esperando desde 07:30', 'parado', 'Esperando'], ['Solda e acabamento', '3 pessoas', 'ok', 'Trabalhando']],
+      cargas: [['Viagem 09 · terças T-01 a T-12', 'prevista 15/12 · não saiu da fábrica', 'parado', '1 dia atrasada'], ['Viagem 10 · vigas V-21 a V-26', 'prevista 17/12 · 07:00', 'ok', 'No prazo']],
+      diario: { autor: 'Encarregado Paulo (fictício) · 10:15', clima: 'Sol, vento 15 km/h', fotos: 5, audio: '“Guindaste parado esperando as terças da viagem 09. Equipe adiantou o grauteamento dos cálices.”' },
+      pilares: { montado: 26, obra: 5, avaria: 1, fabrica: 4 }, avariaEm: 'C3' },
+    { id: 'b', nome: 'Centro de Distribuição Exemplo B', local: 'Itajaí/SC', alerta: 'Frente não liberada há 3 dias',
+      etapas: [['concluida', 100, '', '01/12'], ['bloqueada', 60, '+4d', '12/12'], ['fabrica', 0, '+4d', '08/01'], ['fabrica', 0, '', '29/01'], ['fora', null, '', '']],
+      prazo: { pct: 31, desvio: '+4d', data: '05/02', ruim: true },
+      bloqueio: { quando: '13/12/2026 · 07:10', dias: 3, motivo: 'Blocos de fundação dos eixos D a F sem liberação da construtora (concreto sem laudo de resistência).' },
+      equip: [['Munck 20 t', 'locado · R$ 1.900/dia', 'parado', 'Parado · frente bloqueada']],
+      equipe: [['Montagem', '6 pessoas · remanejadas para a obra C', 'atencao', 'Remanejada']],
+      cargas: [['Viagem 03 · pilares P-19 a P-24', 'segurada na fábrica a pedido', 'atencao', 'Aguardando frente']],
+      diario: { autor: 'Encarregada Rita (fictício) · 08:40', clima: 'Nublado', fotos: 4, audio: '“Construtora ainda não liberou os blocos D, E e F. Fotografei os blocos e o portão.”' },
+      pilares: { montado: 9, obra: 6, avaria: 0, fabrica: 21 }, avariaEm: null },
+    { id: 'c', nome: 'Galpão Industrial Exemplo C', local: 'Blumenau/SC', alerta: null,
+      etapas: [['concluida', 100, '', '10/11'], ['concluida', 100, '', '18/11'], ['concluida', 100, '', '09/12'], ['montando', 88, '', '18/12'], ['montando', 40, '', '22/12']],
+      prazo: { pct: 91, desvio: '', data: '23/12', ruim: false },
+      equip: [['Guindaste 50 t', 'próprio', 'ok', 'Operando'], ['Plataforma elevatória', 'locada · R$ 450/dia', 'ok', 'Operando']],
+      equipe: [['Cobertura', '7 pessoas', 'ok', 'Trabalhando'], ['Reforço da obra B', '6 pessoas', 'ok', 'Trabalhando']],
+      cargas: [['Viagem 14 · telhas e calhas', 'entregue hoje 08:05', 'ok', 'Conferida']],
+      diario: { autor: 'Encarregado Jair (fictício) · 09:55', clima: 'Sol', fotos: 6, audio: '“Cobertura do vão 4 fechada. Amanhã começa a linha de vida.”' },
+      pilares: { montado: 36, obra: 0, avaria: 0, fabrica: 0 }, avariaEm: null }
+  ];
+
+  /* ---------- matriz de avanço ---------- */
+  var matriz = document.getElementById('matriz');
+  OBRAS.forEach(function (o) {
+    var li = el('li');
+    var b = el('button', 'm-linha');
+    b.type = 'button';
+    b.setAttribute('aria-haspopup', 'dialog');
+    var resumo = [o.nome + ', ' + o.local + '.'];
+    var cab = el('span', 'm-obra');
+    cab.appendChild(el('b', null, o.nome));
+    cab.appendChild(el('span', null, o.local + (o.alerta ? ' · ⚠ ' + o.alerta : ' · sem alerta')));
+    cab.appendChild(el('span', 'abrir', 'Abrir detalhes →'));
+    b.appendChild(cab);
+    o.etapas.forEach(function (e, i) {
+      var c = el('span', 'cel c-' + e[0]);
+      c.appendChild(el('span', 'nome-etapa', ETAPAS[i]));
+      c.appendChild(el('b', null, e[1] == null ? '—' : e[1] + '%'));
+      c.appendChild(el('span', 'rot', ROT[e[0]]));
+      if (e[3]) c.appendChild(el('span', 'prev', 'prev. ' + e[3]));
+      if (e[2]) c.appendChild(el('span', 'desvio', e[2]));
+      b.appendChild(c);
+      resumo.push(ETAPAS[i] + ': ' + ROT[e[0]] + (e[1] != null ? ' ' + e[1] + '%' : '') + (e[2] ? ', desvio ' + e[2].replace('d', ' dias') : '') + '.');
+    });
+    var p = el('span', 'cel ' + (o.prazo.ruim ? 'c-prazo-ruim' : 'c-prazo-ok'));
+    p.appendChild(el('span', 'nome-etapa', 'Geral e prazo'));
+    p.appendChild(el('b', null, o.prazo.pct + '%'));
+    p.appendChild(el('span', 'rot', o.prazo.ruim ? 'Atrasando' : 'No prazo'));
+    p.appendChild(el('span', 'prev', 'entrega ' + o.prazo.data));
+    if (o.prazo.desvio) p.appendChild(el('span', 'desvio', o.prazo.desvio));
+    b.appendChild(p);
+    resumo.push('Geral ' + o.prazo.pct + '%, entrega ' + o.prazo.data + (o.prazo.desvio ? ', desvio ' + o.prazo.desvio.replace('d', ' dias') : ', no prazo') + '. Abrir detalhes.');
+    b.setAttribute('aria-label', resumo.join(' '));
+    b.addEventListener('click', function () { abrirGaveta(o, b); });
+    li.appendChild(b);
+    matriz.appendChild(li);
+  });
+
+  /* ---------- gaveta lateral ---------- */
+  var gaveta = document.getElementById('gaveta');
+  var veu = document.getElementById('veu');
+  var gCorpo = document.getElementById('gCorpo');
+  var origem = null;
+  var NOMES_P = { montado: 'Montado', obra: 'Na obra / a caminho', avaria: 'Com avaria', fabrica: 'Na fábrica' };
+
+  function card(titulo, extra) {
+    var c = el('section', 'g-card');
+    var h = el('h4', null, titulo);
+    if (extra) h.appendChild(el('span', null, extra));
+    c.appendChild(h);
+    return c;
+  }
+  function lista(itens) {
+    var ul = el('ul', 'linhas');
+    itens.forEach(function (it) {
+      var li = el('li');
+      var s = el('span', null, it[0]);
+      s.appendChild(el('small', null, it[1]));
+      li.appendChild(s);
+      li.appendChild(el('span', 'tag ' + (it[2] === 'ok' ? 't-ok' : it[2] === 'parado' ? 't-parado' : 't-atencao'), it[3]));
+      ul.appendChild(li);
+    });
+    return ul;
+  }
+
+  function montarGaveta(o) {
+    document.getElementById('gTitulo').textContent = o.nome;
+    document.getElementById('gSub').textContent = o.local + ' · geral ' + o.prazo.pct + '% · entrega ' + o.prazo.data + (o.prazo.desvio ? ' (' + o.prazo.desvio + ')' : ' · no prazo');
+    gCorpo.innerHTML = '';
+
+    if (o.bloqueio) {
+      var bl = card('⛔ Frente não liberada');
+      bl.classList.add('bloqueio');
+      bl.appendChild(el('span', 'carimbo', 'Registrado em ' + o.bloqueio.quando));
+      var ct = el('div', 'contador');
+      ct.appendChild(el('b', null, String(o.bloqueio.dias)));
+      ct.appendChild(el('span', null, 'dias parados por causa de terceiros'));
+      bl.appendChild(ct);
+      bl.appendChild(el('p', null, o.bloqueio.motivo + ' 4 fotos anexadas.'));
+      var bt = el('button', 'btn btn-cor btn-largo', 'Gerar notificação técnica (PDF)');
+      bt.type = 'button';
+      var ok = el('div', 'nt-ok');
+      ok.hidden = true;
+      ok.setAttribute('role', 'status');
+      bt.addEventListener('click', function () {
+        ok.hidden = false;
+        ok.textContent = 'Notificação técnica NT-2026-0142 gerada · código de conferência 9f3a…c71e';
+        ok.appendChild(el('small', null, 'Exemplo da demonstração: nenhum arquivo é criado aqui. Leva data, hora, fotos e o histórico da espera.'));
+        bt.disabled = true;
+      });
+      bl.appendChild(bt);
+      bl.appendChild(ok);
+      gCorpo.appendChild(bl);
+    }
+
+    var custoParado = 0;
+    o.equip.forEach(function (e) { if (e[2] === 'parado') { var m = e[1].match(/R\$ ([\d.]+)/); if (m) custoParado += parseInt(m[1].replace(/\./g, ''), 10); } });
+    if (o.id === 'a') custoParado += 8 * 380;
+    var eq = card('Equipamentos', custoParado ? 'parado: ' + moeda.format(custoParado) + '/dia' : 'tudo operando');
+    eq.appendChild(lista(o.equip));
+    gCorpo.appendChild(eq);
+
+    var te = card('Equipes');
+    te.appendChild(lista(o.equipe));
+    gCorpo.appendChild(te);
+
+    var cg = card('Cargas e compras');
+    cg.appendChild(lista(o.cargas));
+    gCorpo.appendChild(cg);
+
+    /* peças + planta */
+    var tot = o.pilares.montado + o.pilares.obra + o.pilares.avaria + o.pilares.fabrica;
+    var pc = card('Pilares desta montagem', o.pilares.montado + ' de ' + tot + ' montados');
+    var barra = el('div', 'barra-pecas');
+    barra.setAttribute('role', 'group');
+    barra.setAttribute('aria-label', 'Filtrar pilares por situação');
+    var filtroAtual = null;
+    var botoesBarra = [];
+    ['montado', 'obra', 'avaria', 'fabrica'].forEach(function (k) {
+      if (!o.pilares[k]) return;
+      var s = el('button', 'p-' + k, String(o.pilares[k]));
+      s.type = 'button';
+      s.style.flexGrow = o.pilares[k];
+      s.setAttribute('aria-pressed', 'false');
+      s.setAttribute('aria-label', NOMES_P[k] + ': ' + o.pilares[k]);
+      s.title = NOMES_P[k];
+      s.addEventListener('click', function () {
+        filtroAtual = filtroAtual === k ? null : k;
+        botoesBarra.forEach(function (x) { x.setAttribute('aria-pressed', x === s && filtroAtual ? 'true' : 'false'); });
+        barra.classList.toggle('filtrando', !!filtroAtual);
+        pilares.forEach(function (pb) { pb.classList.toggle('apagado', !!filtroAtual && pb.dataset.st !== filtroAtual); });
+      });
+      botoesBarra.push(s);
+      barra.appendChild(s);
+    });
+    pc.appendChild(barra);
+    var leg = el('ul', 'legenda');
+    leg.setAttribute('aria-hidden', 'true');
+    leg.style.marginTop = '0';
+    leg.style.marginBottom = '10px';
+    ['montado', 'obra', 'avaria', 'fabrica'].forEach(function (k) { var li = el('li'); li.appendChild(el('i', 'p-' + k)); li.appendChild(document.createTextNode(NOMES_P[k])); leg.appendChild(li); });
+    pc.appendChild(leg);
+
+    var COLS = ['A', 'B', 'C', 'D', 'E', 'F'], LIN = 6;
+    var wrap = el('div', 'planta-wrap');
+    var planta = el('div', 'planta');
+    planta.style.gridTemplateColumns = '22px repeat(' + COLS.length + ',1fr)';
+    planta.setAttribute('role', 'group');
+    planta.setAttribute('aria-label', 'Planta esquemática por eixos, A a F por 1 a ' + LIN);
+    planta.appendChild(el('span'));
+    COLS.forEach(function (c) { planta.appendChild(el('span', 'eixo', c)); });
+    var fila = [];
+    ['montado', 'obra', 'fabrica'].forEach(function (k) { for (var i = 0; i < o.pilares[k]; i++) fila.push(k); });
+    var ficha = el('div', 'ficha', 'Toque num pilar para ver peso, lote e previsão.');
+    ficha.setAttribute('aria-live', 'polite');
+    var pilares = [];
+    var idx = 0;
+    for (var r = 1; r <= LIN; r++) {
+      planta.appendChild(el('span', 'eixo', String(r)));
+      for (var ci = 0; ci < COLS.length; ci++) {
+        var eixo = COLS[ci] + r;
+        var st = (o.avariaEm === eixo) ? 'avaria' : (fila[idx++] || 'fabrica');
+        var pb = el('button', 'pilar p-' + st, eixo);
+        pb.type = 'button';
+        pb.dataset.st = st;
+        pb.setAttribute('aria-pressed', 'false');
+        pb.setAttribute('aria-label', 'Pilar eixo ' + eixo + ', ' + NOMES_P[st]);
+        (function (pb, eixo, st, n) {
+          pb.addEventListener('click', function () {
+            pilares.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+            pb.setAttribute('aria-pressed', 'true');
+            var peso = (4100 + (n % 5) * 60).toLocaleString('pt-BR') + ' kg';
+            var lote = 'Lote L-' + String(30 + Math.floor(n / 6)).padStart(3, '0');
+            var info = st === 'montado' ? 'Montado em ' + String(2 + (n % 12)).padStart(2, '0') + '/12 · conferido com foto.'
+              : st === 'obra' ? 'Na obra desde 15/12 · previsão de montagem: 17/12.'
+              : st === 'avaria' ? 'Trinca na base · 3 fotos · reposição prevista para 19/12.'
+              : 'Na fábrica · previsão de entrega: ' + (o.bloqueio ? 'aguardando liberação da frente' : '20/12') + '.';
+            ficha.innerHTML = '';
+            ficha.appendChild(el('b', null, 'Pilar ' + eixo + ' · ' + peso + ' · ' + lote));
+            ficha.appendChild(document.createTextNode(NOMES_P[st] + '. ' + info));
+          });
+        })(pb, eixo, st, r * 6 + ci);
+        pilares.push(pb);
+        planta.appendChild(pb);
+      }
+    }
+    wrap.appendChild(planta);
+    pc.appendChild(wrap);
+    pc.appendChild(ficha);
+    gCorpo.appendChild(pc);
+
+    var dc = card('Diário de hoje', o.diario.fotos + ' fotos');
+    dc.appendChild(el('p', 'autor', o.diario.autor + ' · ' + o.diario.clima));
+    var fotos = el('div', 'fotos');
+    fotos.setAttribute('aria-label', o.diario.fotos + ' fotos anexadas');
+    for (var f = 1; f <= 3; f++) fotos.appendChild(el('span', null, 'foto ' + f));
+    fotos.appendChild(el('span', null, '+' + (o.diario.fotos - 3)));
+    dc.appendChild(fotos);
+    var au = el('div', 'audio');
+    au.appendChild(el('b', null, 'Áudio 0:42'));
+    au.appendChild(el('span', null, 'Transcrito: ' + o.diario.audio));
+    dc.appendChild(au);
+    gCorpo.appendChild(dc);
+  }
+
+  function focaveis() { return Array.prototype.slice.call(gaveta.querySelectorAll('button:not([disabled]),a[href]')); }
+  function abrirGaveta(o, botao) {
+    origem = botao;
+    montarGaveta(o);
+    veu.hidden = false; gaveta.hidden = false;
+    document.body.classList.add('travado');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { veu.classList.add('aberto'); gaveta.classList.add('aberta'); }); });
+    gCorpo.scrollTop = 0;
+    document.getElementById('gFechar').focus();
+  }
+  function fecharGaveta() {
+    veu.classList.remove('aberto'); gaveta.classList.remove('aberta');
+    document.body.classList.remove('travado');
+    var rapido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setTimeout(function () { veu.hidden = true; gaveta.hidden = true; }, rapido ? 0 : 300);
+    if (origem) origem.focus();
+  }
+  document.getElementById('gFechar').addEventListener('click', fecharGaveta);
+  veu.addEventListener('click', fecharGaveta);
+  document.addEventListener('keydown', function (e) {
+    if (gaveta.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); fecharGaveta(); }
+    if (e.key === 'Tab') {
+      var f = focaveis(); if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+
+  /* ---------- simulador (nada é guardado nem enviado) ---------- */
+  /* Mesma conta da referência aprovada: economia = custo diário × obras × dias evitados;
+     retorno = REF_INVESTIMENTO ÷ custo diário (mínimo 0,5). REF_INVESTIMENTO depende do preço (a confirmar). */
+  var REF_INVESTIMENTO = 6500;
+  var sD = document.getElementById('sDiaria'), sO = document.getElementById('sObras'), sN = document.getElementById('sDias');
+  function pinta(r) { r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); }
+  function simular() {
+    var diaria = +sD.value, obras = +sO.value, dias = +sN.value;
+    var diarias = obras * dias, economia = diaria * diarias;
+    var txtD = moeda.format(diaria) + ' / dia', txtO = obras + (obras === 1 ? ' obra' : ' obras'), txtN = dias + (dias === 1 ? ' dia' : ' dias') + ' / obra';
+    [sD, sO, sN].forEach(pinta);
+    document.getElementById('oDiaria').textContent = txtD; sD.setAttribute('aria-valuetext', txtD);
+    document.getElementById('oObras').textContent = txtO; sO.setAttribute('aria-valuetext', txtO);
+    document.getElementById('oDias').textContent = txtN; sN.setAttribute('aria-valuetext', txtN);
+    document.getElementById('rAno').textContent = moeda.format(economia);
+    var eq = document.getElementById('rEquivale');
+    eq.textContent = '';
+    eq.append('Equivalente a ');
+    var st = document.createElement('strong'); st.textContent = diarias + (diarias === 1 ? ' diária inteira' : ' diárias inteiras'); eq.append(st);
+    eq.append(' de guindaste e equipe salvas no ano.');
+    var payback = Math.max(0.5, REF_INVESTIMENTO / diaria).toFixed(1).replace('.', ',');
+    document.getElementById('rPayback').textContent = 'Se paga em ' + payback + ' dias evitados';
+  }
+  [sD, sO, sN].forEach(function (r) { r.addEventListener('input', simular); });
+  simular();
+
+  /* ---------- animações de entrada ---------- */
+  var surgem = document.querySelectorAll('.surge');
+  var barrasKpi = document.querySelectorAll('.kpi .barra i');
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visto'); obs.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    surgem.forEach(function (s) { obs.observe(s); });
+    var obsK = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.style.width = e.target.dataset.largura; obsK.unobserve(e.target); } });
+    });
+    barrasKpi.forEach(function (b) { obsK.observe(b); });
+  } else {
+    surgem.forEach(function (s) { s.classList.add('visto'); });
+    barrasKpi.forEach(function (b) { b.style.width = b.dataset.largura; });
+  }
+
+  /* ---------- barra fixa no celular depois do herói ---------- */
+  var barraFixa = document.getElementById('barraFixa');
+  var cta = document.getElementById('ctaTestar');
+  var interesse = document.getElementById('interesse');
+  if ('IntersectionObserver' in window) {
+    var ctaVisivel = true, interesseVisivel = false;
+    var atualizar = function () {
+      var mostrar = !ctaVisivel && !interesseVisivel;
+      barraFixa.classList.toggle('visivel', mostrar);
+      barraFixa.setAttribute('aria-hidden', mostrar ? 'false' : 'true');
+      barraFixa.querySelector('a').tabIndex = mostrar ? 0 : -1;
+    };
+    new IntersectionObserver(function (e) { ctaVisivel = e[0].isIntersecting; atualizar(); }).observe(cta);
+    new IntersectionObserver(function (e) { interesseVisivel = e[0].isIntersecting; atualizar(); }).observe(interesse);
+  }
+
+  /* ---------- lista de interesse pelo WhatsApp ---------- */
   var WHATSAPP = '5547992493055';
   var EMAIL = 'contato@excellentsolucoes.com.br';
   var PRODUTO = 'Prumo e Rumo · Pré-moldados';

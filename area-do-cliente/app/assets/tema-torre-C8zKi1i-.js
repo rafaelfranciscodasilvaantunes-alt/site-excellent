@@ -1,0 +1,1 @@
+import{t as e}from"./react-DlmbjZJV.js";e();function t(e){try{return globalThis.localStorage?.getItem(e)===`claro`?`claro`:`escuro`}catch{return`escuro`}}function n(e,t){try{globalThis.localStorage?.setItem(e,t)}catch{}}export{t as n,n as t};

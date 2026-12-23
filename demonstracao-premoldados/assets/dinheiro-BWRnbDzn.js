@@ -1,1 +1,0 @@
-import{Wn as e}from"./src-CopX_j-M.js";var t=1000000n;function n(n){let{quantidade:r,valorUnitarioCentavos:i}=n;if(!Number.isFinite(r)||r<0)throw new e(`Quantidade inválida: ${r}.`);if(!Number.isSafeInteger(i)||i<0)throw new e(`Valor unitário deve ser inteiro de centavos não negativo: ${i}.`);let a=BigInt(Math.round(r*1e6))*BigInt(i);return Number((a+t/2n)/t)}export{n as t};

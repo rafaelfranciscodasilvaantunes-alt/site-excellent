@@ -1,1 +1,0 @@
-import{mn as e}from"./src-CopX_j-M.js";import{s as t}from"./base-C8PDR3FB.js";import{a as n,c as r,r as i,s as a,t as o}from"./cronograma-D39-HGIZ.js";function s(){return e({versoes:r,tarefas:a,aprovacoes:[],itensOrcamento:[],apontamentos:o,midias:n,diarios:i})}var c=t;export{s as n,c as t};

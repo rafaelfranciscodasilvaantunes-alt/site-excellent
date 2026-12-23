@@ -1,0 +1,1 @@
+var e=[`orcamento`,`estudo`,`projetos`,`aprovacoes`,`compatibilizacao`,`compras`,`execucao`,`entrega`];export{e as t};

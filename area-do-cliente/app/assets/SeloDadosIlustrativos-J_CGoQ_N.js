@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-LKYXHABd.js";var t=e(),n=`Dados ilustrativos. Nada é salvo.`;function r({texto:e=n}){return(0,t.jsxs)(`span`,{className:`pr-selo-ilustrativo`,children:[(0,t.jsx)(`span`,{className:`pr-selo-ilustrativo__ponto`,"aria-hidden":`true`}),e]})}export{r as t};

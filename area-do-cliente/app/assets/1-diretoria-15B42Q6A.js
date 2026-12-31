@@ -23,7 +23,7 @@ A diretoria vê todas as obras da construtora. Na tela **Todas as obras** aparec
 1. Na tela **Todas as obras**, toque em **Nova obra**.
 2. Preencha o nome da obra e a cidade.
 3. Escolha como a construtora é remunerada: **preço fechado**, **custo + percentual**, **custo + valor fixo**, **por metro quadrado** ou **mão de obra**.
-4. Confira a simulação. Ela mostra, de cada R$ 100 mil, quanto é custo, imposto e remuneração.
+4. Confira a simulação. Ela mostra, de cada R$\xA0100\xA0mil, quanto é custo, imposto e remuneração.
 5. Toque em **Criar obra**.
 
 Para mudar depois, abra a obra e toque em **Como a empresa é remunerada**.
